@@ -11,8 +11,8 @@ font: "allerta-stencil"
 # Kept out of the fiction/myproject tag lists (130 pages would bury the books); still in the sitemap
 override:tags: []
 eleventyComputed:
-  title: "{{ c.shownName }} · Book of Original Characters"
-  description: "{{ c.chapter.title }}: {{ c.shownName }}, from MYPROJECT Book 1 (the Stickverse's original characters)."
+  title: "{{ c.shownName | safe }} · Book of Original Characters"
+  description: "{{ c.chapter.title | safe }}: {{ c.shownName | safe }}, from MYPROJECT Book 1 (the Stickverse's original characters)."
 ---
 
 {#

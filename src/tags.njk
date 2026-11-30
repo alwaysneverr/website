@@ -5,7 +5,7 @@ pagination:
   alias: chunk
 layout: base
 eleventyComputed:
-  title: "Entries Tagged “{{ chunk.tagName }}”"
+  title: "Entries Tagged “{{ chunk.tagName | safe }}”"
   permalink: "/tags/{{ chunk.slug }}/{% if chunk.pageNumber > 0 %}{{ chunk.pageNumber }}/{% endif %}index.html"
 ---
 

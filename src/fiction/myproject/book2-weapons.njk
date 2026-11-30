@@ -11,8 +11,8 @@ font: "allerta-stencil"
 # Kept out of the fiction/myproject tag lists; still in the sitemap
 override:tags: []
 eleventyComputed:
-  title: "{{ w.name }} · Book of Weapons"
-  description: "{{ w.chapter.title }}: {{ w.name }}, from MYPROJECT Book 2 (the Stickverse's weapons)."
+  title: "{{ w.name | safe }} · Book of Weapons"
+  description: "{{ w.chapter.title | safe }}: {{ w.name | safe }}, from MYPROJECT Book 2 (the Stickverse's weapons)."
 ---
 
 {#
