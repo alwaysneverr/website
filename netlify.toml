@@ -41,3 +41,8 @@
   from = "/fiction/myproject/book1/wright-wickedness-wilkinson/"
   to = "/fiction/myproject/book1/wright-wicked-wilkinson/"
   status = 301
+
+[[redirects]]
+  from = "/fiction/myproject/book1/4/"
+  to = "/fiction/myproject/book1/baby-4/"
+  status = 301
