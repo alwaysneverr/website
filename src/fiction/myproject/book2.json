@@ -333,8 +333,8 @@
        "He found the sword in his backyard after a meteor shower hit his city",
        "Forged by the Unknown Sword-maker from a metal that was one of the Creator's Gifts"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "F",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -352,8 +352,8 @@
        "A dual big sword, held with his four hands",
        "Made together with The Invisible Twin, as a pair"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "F",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -364,8 +364,8 @@
        "The sword is famously invisible and cannot be perceived by any means, except if its owner allow you to see it",
        "Made together with The Minnesota Twin, as a pair"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "F",
+      "availability": "Artifact Rare",
       "skills": []
      }
     ]
@@ -385,8 +385,8 @@
        "A small necklace with a fang attached, which its owner can shapeshift into a big reaper-like blade",
        "With it, Chain Reaper beat the former No. 1, Robert Mueller"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "F",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -396,8 +396,8 @@
        "Owned by Robert \"Bob\" Mueller, No. 2 of the 100 Good Swordsmen",
        "Made from a meteorite"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -691,8 +691,8 @@
       "skills": []
      },
      {
-      "id": "the-scale",
-      "name": "The Scale",
+      "id": "justice-sword",
+      "name": "Justice Sword",
       "info": [
        "Owned by \"Justicia\", No. 33 of the 100 Good Swordsmen"
       ],
