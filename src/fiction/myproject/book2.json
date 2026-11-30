@@ -40,6 +40,11 @@
       "code": "F",
       "name": "Forbidden",
       "oldName": null
+     },
+     {
+      "code": "TC",
+      "name": "Creator",
+      "oldName": null
      }
     ]
    },
@@ -939,6 +944,26 @@
     ]
    },
    {
+    "id": "the-creators-own",
+    "title": "The Creator's Own",
+    "intro": [
+     "What the Creator keeps for himself."
+    ],
+    "entries": [
+     {
+      "id": "the-eraser",
+      "name": "The Eraser",
+      "info": [
+       "The Creator's own eraser",
+       "Besides C-Prototype's Eraser Hand, the only thing that can permanently end someone's life instead of sending them to the Deleted World"
+      ],
+      "danger": "TC",
+      "availability": "Artifact Rare",
+      "skills": []
+     }
+    ]
+   },
+   {
     "id": "project-x-and-government-prototypes",
     "title": "Project X and Government Prototypes",
     "intro": [],
@@ -1016,6 +1041,59 @@
       ],
       "danger": "B",
       "availability": "Artifact Rare",
+      "skills": []
+     }
+    ]
+   },
+   {
+    "id": "boards",
+    "title": "Boards",
+    "intro": [
+     "The Fast Characters' hoverboards. None of them are made for combat."
+    ],
+    "entries": [
+     {
+      "id": "starglen-board",
+      "name": "Starglen Board",
+      "info": [
+       "Owned by Ton Wruise",
+       "Lightweight, stylish, and very fast"
+      ],
+      "danger": "S",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "lazy-board",
+      "name": "Lazy Board",
+      "info": [
+       "Owned by Donladson McSloth",
+       "Very thick, with a stylized bathtub instead of standing room, a place to put your booze and food, and generally just great for people that wanted to feel the wind as they have a bath"
+      ],
+      "danger": "S",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "magical-woodboard",
+      "name": "Magical Woodboard",
+      "info": [
+       "Owned by Megiq the Wizard",
+       "Powered by magic, it used to be a regular woodboard, taken straight out of the dumpster"
+      ],
+      "danger": "S",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "hoverbooth",
+      "name": "Hoverbooth",
+      "info": [
+       "The Hoverbooth 1 is the first mass-produced hoverboard to be released and sold to many people",
+       "Also known as the extra-plain hoverboard: other than a single button near your foot for a brake, it is not very stylish and rather thick"
+      ],
+      "danger": "S",
+      "availability": "Common",
       "skills": []
      }
     ]

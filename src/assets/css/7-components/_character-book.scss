@@ -506,7 +506,7 @@ html[data-theme="light"] .cbook {
    ========================================================================== */
 
 .cbook--weapons {
-  // Danger levels, S (safe) to F (forbidden)
+  // Danger levels, S (safe) to F (forbidden), then TC (Creator): the Creator's own things
   --cb-s: #34d399;
   --cb-a: #2dd4bf;
   --cb-b: #60a5fa;
@@ -514,6 +514,7 @@ html[data-theme="light"] .cbook {
   --cb-d: #fb923c;
   --cb-dd: #f87171;
   --cb-f: #f43f5e;
+  --cb-tc: #fbbf24;
 }
 
 html[data-theme="light"] .cbook--weapons {
@@ -524,6 +525,7 @@ html[data-theme="light"] .cbook--weapons {
   --cb-d: #c2410c;
   --cb-dd: #b91c1c;
   --cb-f: #9f1239;
+  --cb-tc: #92400e;
 }
 
 .cbook-legends {
@@ -592,6 +594,8 @@ html[data-theme="light"] .cbook--weapons {
   &--d { color: var(--cb-d); }
   &--dd { color: var(--cb-dd); }
   &--f { color: var(--cb-f); background: color-mix(in srgb, var(--cb-f) 14%, transparent); }
+  // Above the scale: a double gold border
+  &--tc { color: var(--cb-tc); border-style: double; border-width: 4px; background: color-mix(in srgb, var(--cb-tc) 16%, transparent); }
 }
 
 .cbook-card--weapon .cbook-card__head { align-items: center; }
