@@ -528,14 +528,14 @@
       "skills": []
      },
      {
-      "id": "laser-saber",
-      "name": "Laser Saber",
+      "id": "dual-mode",
+      "name": "Dual Mode",
       "info": [
        "Owned by Darth Sticker, No. 9 of the 100 Good Swordsmen",
-       "A dual laser saber"
+       "A dual laser saber, the only saber among the 100"
       ],
       "danger": "C",
-      "availability": "Rare",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -888,10 +888,11 @@
       "id": "the-hand-of-tou-lou",
       "name": "The Hand of Tou-Lou",
       "info": [
-       "Owned by Taya \"Roller\" Martinez, No. 69 of the 100 Good Swordsmen"
+       "Owned by Taya \"Roller\" Martinez, No. 69 of the 100 Good Swordsmen",
+       "A pair of sais"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
