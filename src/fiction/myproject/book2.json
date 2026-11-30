@@ -371,6 +371,40 @@
     ]
    },
    {
+    "id": "weapons-of-the-7-great-swordsmen",
+    "title": "Weapons of the 7 Great Swordsmen",
+    "intro": [
+     "The 7 Great Swordsmen's weapons that aren't among the 7 Great Swords."
+    ],
+    "entries": [
+     {
+      "id": "the-gun-katana",
+      "name": "The Gun Katana",
+      "info": [
+       "Owned by Zone Pawn-O, No. 7 of the 7 Great Swordsmen",
+       "A katana that can shoot bullets like a gun",
+       "Its base material is known to be the hardest material in the world",
+       "Its ridiculous look and name got its owner ridiculed and underestimated at first"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "10-tornado-blade",
+      "name": "10 Tornado Blade",
+      "info": [
+       "Owned by Ray Boink, No. 6 of the 7 Great Swordsmen",
+       "Known before as the Tornado Sword, one of the Unknown Sword-maker's two Legendaries, before it was shattered",
+       "It was shattered, rumouredly, by the previous owner of the blade, Tor N., who fought one of the lost legendary swordsmen, the Bladedancer"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     }
+    ]
+   },
+   {
     "id": "100-good-swords",
     "title": "100 Good Swords",
     "intro": [
