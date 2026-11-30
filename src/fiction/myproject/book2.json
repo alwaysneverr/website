@@ -318,6 +318,39 @@
     "byLetter": true
    },
    {
+    "id": "legendary-swords",
+    "title": "Legendary Swords",
+    "intro": [
+     "The swords of the 3 Legendary Swordsmen, and the Unknown Sword-maker's two Legendaries. The other Legendary is still unknown."
+    ],
+    "entries": [
+     {
+      "see": "excalibur",
+      "info": [
+       "Held by The Knight, one of the 3 Legendary Swordsmen"
+      ]
+     },
+     {
+      "id": "ancient-ohms-sword",
+      "name": "Ancient Ohm's Sword",
+      "info": [
+       "Wielded by Ancient Ohm, known as the Ancient, one of the 3 Legendary Swordsmen",
+       "A material-magic fusion of a sword",
+       "Its owner held the knowledge of a certain 'magic'"
+      ],
+      "danger": "F",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "see": "10-tornado-blade",
+      "info": [
+       "Once the Tornado Sword, one of the Unknown Sword-maker's two Legendaries, before it was shattered"
+      ]
+     }
+    ]
+   },
+   {
     "id": "7-great-swords",
     "title": "7 Great Swords",
     "intro": [
@@ -386,8 +419,8 @@
        "Its base material is known to be the hardest material in the world",
        "Its ridiculous look and name got its owner ridiculed and underestimated at first"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "D",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -398,8 +431,8 @@
        "Known before as the Tornado Sword, one of the Unknown Sword-maker's two Legendaries, before it was shattered",
        "It was shattered, rumouredly, by the previous owner of the blade, Tor N., who fought one of the lost legendary swordsmen, the Bladedancer"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "DD",
+      "availability": "Artifact Rare",
       "skills": []
      }
     ]
@@ -441,8 +474,8 @@
        "Owned by Tobius Jackson, No. 3 of the 100 Good Swordsmen",
        "Spews lava"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "D",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -452,8 +485,8 @@
        "Owned by Ronald Terusby, No. 4 of the 100 Good Swordsmen",
        "Two swords that create a sonic beam when they touch, which disorients people"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -464,8 +497,8 @@
        "A big blade shaped like two crescent moons molded together",
        "Its owner can generate energy into the blade through unknown means"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -475,8 +508,8 @@
        "Owned by Chestnut Bell, No. 7 of the 100 Good Swordsmen",
        "Comes with flashy background sounds and all"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Very Rare",
       "skills": []
      },
      {
@@ -485,8 +518,8 @@
       "info": [
        "Owned by @#$!@#$&@$ (read: Takk'har Saenta), No. 8 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -496,8 +529,8 @@
        "Owned by Darth Sticker, No. 9 of the 100 Good Swordsmen",
        "A dual laser saber"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Rare",
       "skills": []
      },
      {
@@ -506,8 +539,8 @@
       "info": [
        "Owned by Marley, No. 10 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -517,8 +550,8 @@
        "Owned by Jon, No. 11 of the 100 Good Swordsmen",
        "A normal sword"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -528,8 +561,8 @@
        "Owned by Ron, No. 12 of the 100 Good Swordsmen",
        "Smaller than an actual sword, but pours out a red aura that lengthens it to a real sword's length"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -540,8 +573,8 @@
        "A heavy-duty blade, basically a BFS, but much heavier",
        "Wielded with momentum"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -552,8 +585,8 @@
        "Two daggers that she can throw and return back with an invisible string",
        "In actuality, more like a kusarigama"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -564,8 +597,8 @@
        "A regular... sword?",
        "Able to cut through any bondage, but otherwise normal"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -575,8 +608,8 @@
        "Owned by Yon, No. 16 of the 100 Good Swordsmen",
        "Four scythes that make a circle"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -586,8 +619,8 @@
        "Owned by \"J\", No. 17 of the 100 Good Swordsmen",
        "Wielded with his imperfect slow-motion power"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -597,8 +630,8 @@
        "Owned by \"Law\", No. 18 of the 100 Good Swordsmen",
        "Able to empower itself when the opponents it faces are dealing with guilt, or just general distress"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -608,8 +641,8 @@
        "Owned by \"Air\", No. 19 of the 100 Good Swordsmen",
        "His airbending allowed him to be called a swordsman because it can cut many things"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -619,8 +652,8 @@
        "Owned by \"Wrath\", No. 20 of the 100 Good Swordsmen",
        "Empowers itself from its wielder's own anger and anyone else that is angry in its vicinity"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "D",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -631,8 +664,8 @@
        "Three-pronged weapon that looks like nothing you've ever seen",
        "Made out of the Dragon's Claw"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "D",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -642,8 +675,8 @@
        "Owned by \"Pride\", No. 22 of the 100 Good Swordsmen",
        "Empowers itself the more its wielder feels prideful, or anyone else within its vicinity that is prideful"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "D",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -652,8 +685,8 @@
       "info": [
        "Owned by \"Death\", No. 23 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "DD",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -662,8 +695,8 @@
       "info": [
        "Owned by \"Fire\", No. 24 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -674,8 +707,8 @@
        "Gives off a different power when there is chaos or when there is order",
        "Is at its weakest when there is balance"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -685,8 +718,8 @@
        "Owned by \"Greed\", No. 27 of the 100 Good Swordsmen",
        "Made out of the most valuable metal in the universe, possibly the same one as the Infinity"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -697,8 +730,8 @@
        "A coin that can be flipped to reveal a golden sword, or a hammer, whenever it is in the vicinity of a guilty person",
        "The Decider's Hammer: the name of the hammer that can appear when the coin is tossed. Looks like a judge's hammer"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -708,8 +741,8 @@
        "Owned by Zach, No. 31 of the 100 Good Swordsmen",
        "A big sword, taken from the ruins of Sticktartica"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -720,8 +753,8 @@
        "The blade is made entirely out of water and kept safe in a scabbard-like container",
        "The water is taken straight from the spiritual world, bestowed to her when she was chosen as representative"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -730,8 +763,8 @@
       "info": [
        "Owned by \"Justicia\", No. 33 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -742,8 +775,8 @@
        "It lengthens itself while conflict is happening, reaching up to 20 feet in length",
        "The aspect of War itself grows while the sword is growing, making him look normal while carrying the big sword"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "DD",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -753,8 +786,8 @@
        "Owned by \"Cockatrice\", No. 36 of the 100 Good Swordsmen",
        "Petrifying effect on hit, can be resisted"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "D",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -765,8 +798,8 @@
        "May have an interesting effect when the wielder is facing someone that is attracted to her",
        "Possibly lowering their reaction time or making them unwilling to hit its wielder"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -776,8 +809,8 @@
        "Owned by \"Executioner\", No. 38 of the 100 Good Swordsmen",
        "Taken straight from a guillotine"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -787,8 +820,8 @@
        "Owned by \"Famine\", No. 40 of the 100 Good Swordsmen",
        "Summons skeletons of those who died from famine as the aspect of Famine pulls out their sword"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "DD",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -798,8 +831,8 @@
        "Owned by \"Earth\", No. 41 of the 100 Good Swordsmen",
        "Its owner is also an actually good sword combatant, but was forced to use the warhammer because of the prideful Earth Kingdom's mandate"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -810,8 +843,8 @@
        "Six katanas, in three pairs",
        "Wielded alongside two big shields"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -820,8 +853,8 @@
       "info": [
        "Owned by \"Envy\", No. 45 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "C",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -831,8 +864,8 @@
        "Owned by \"Pestilence\", No. 47 of the 100 Good Swordsmen",
        "Rumored to be stronger now since the outbreak of the CZ virus"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "DD",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -842,8 +875,8 @@
        "Owned by Xetix, No. 55 of the 100 Good Swordsmen",
        "One of the fastest swords in the world"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      },
      {
@@ -862,8 +895,8 @@
       "info": [
        "Owned by Xaxa, No. 78 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "A",
+      "availability": "Uncommon",
       "skills": []
      },
      {
@@ -872,8 +905,117 @@
       "info": [
        "Owned by Larry Chain, No. 86 of the 100 Good Swordsmen"
       ],
-      "danger": "",
-      "availability": "",
+      "danger": "B",
+      "availability": "Artifact Rare",
+      "skills": []
+     }
+    ]
+   },
+   {
+    "id": "the-creators-gifts",
+    "title": "The Creator's Gifts",
+    "intro": [
+     "Things the Creator made with his own power and handed to someone."
+    ],
+    "entries": [
+     {
+      "id": "drawing-pen",
+      "name": "Drawing Pen",
+      "info": [
+       "Owned by the \"Doodle Creator\"",
+       "Able to create anything out of a drawing, albeit lasting temporarily",
+       "The better the weapon drawn, the longer it takes to draw"
+      ],
+      "danger": "F",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "see": "the-infinity",
+      "info": [
+       "Its metal was one of the Creator's Gifts"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "project-x-and-government-prototypes",
+    "title": "Project X and Government Prototypes",
+    "intro": [],
+    "entries": [
+     {
+      "id": "widespread-gun-prototype",
+      "name": "Widespread Gun Prototype",
+      "info": [
+       "Project X's prototype, stolen by Yui (Agent Silver) before she got caught",
+       "Turns its shots into widespread bullets, or back to regular",
+       "Has a button that unleashes carnage mode, raining bullets on enemies"
+      ],
+      "danger": "D",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "prototype-portal-gun",
+      "name": "Prototype Portal Gun",
+      "info": [
+       "Acquired by the government, and stolen by G. Fühlmann",
+       "Lets its user move around faster through portals"
+      ],
+      "danger": "B",
+      "availability": "Artifact Rare",
+      "skills": []
+     }
+    ]
+   },
+   {
+    "id": "other-weapons",
+    "title": "Other Weapons",
+    "intro": [],
+    "entries": [
+     {
+      "id": "magic-cane",
+      "name": "Magic Cane",
+      "info": [
+       "Owned by 1 (or Mr. 1), head of the Numbers Family",
+       "Shoots magic blasts",
+       "Its \"?\" mode turns it into a shotgun cane"
+      ],
+      "danger": "C",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "the-unbreakable-rocket",
+      "name": "The Unbreakable Rocket",
+      "info": [
+       "Owned by Ton \"Rocketrider\" L.",
+       "A big rocket that weirdly never breaks when it crashes through anything"
+      ],
+      "danger": "C",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "machine-gun-jetpack",
+      "name": "Machine Gun Jetpack",
+      "info": [
+       "Stolen by Barry Steakfries from a laboratory, over and over, in his temporal loop"
+      ],
+      "danger": "C",
+      "availability": "Artifact Rare",
+      "skills": []
+     },
+     {
+      "id": "b-and-b",
+      "name": "B&B",
+      "info": [
+       "The melee weapons of Barnabus Berringer, \"B&B\", leader of the Seven",
+       "Non-magical",
+       "In his hands, unnaturally good at keeping Levan at bay"
+      ],
+      "danger": "B",
+      "availability": "Artifact Rare",
       "skills": []
      }
     ]
