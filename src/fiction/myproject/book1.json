@@ -1705,7 +1705,7 @@
       "children": [],
       "edit": {
        "name": "J",
-       "power": "Project X: Slo-Mo Potion, \"The Cane Sword\"",
+       "power": "Project X: Slo-Mo Potion, 100 Good Swordsmen Member (The Cane Sword)",
        "bio": [
         "\"J\" is a swordsman who owns \"The Cane Sword\". He is a member of Project X after he drank an imperfect potion of Slow Motion. He is also known as \"The Beast with a Weird Nose\" amongst the members of the 100 Good Swordsmen, because of his j-shaped nose that earns him his name."
        ],
@@ -2900,7 +2900,7 @@
       "children": [],
       "edit": {
        "name": "Xetix the \"-|x|-\"",
-       "power": "One Hundred Good Swordsmen (The Unseen)",
+       "power": "100 Good Swordsmen Member (The Unseen)",
        "bio": [
         "Xetix the \"-|x|-\" is one of the One Hundred Good Swordsmen (#55), wielding one of the 100 Good Swords, \"The Unseen\". The sword is known as one of the fastest sword in the world. He is also the younger brother of \"Sickness\", and it was rumoured that he was the original owner of \"World Shredder\", which he reveal is a family heirloom."
        ],
@@ -4074,7 +4074,8 @@
         ],
         "hidden": [],
         "children": [],
-        "rank": 42
+        "rank": 42,
+        "rankOf": "100 Good Swordsmen Member"
        }
       ]
      }
