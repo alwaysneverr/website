@@ -26,9 +26,10 @@ book1.sections.forEach((section, i) => {
         const subgroup = { id: entry.id, name: entry.name, script: isAncient(entry.id) ? scriptName(entry.name) : null };
         for (const name of entry.children) {
           const id = slug(name);
+          // The subgroup's own lines (Ancient Ones: the couple) are shown on each member's page
           characters.push({
-            id, name, shownName: name, chapter, group, subgroup, placeholder: true,
-            info: [], quote: [], attribution: null, skills: [], hidden: [], children: [],
+            id, name, shownName: name, chapter, group, subgroup, placeholder: !entry.info.length,
+            info: entry.info, quote: [], attribution: null, skills: [], hidden: [], children: [],
             image: findImage('book1', id),
             script: subgroup.script ? scriptName(name) : null,
           });

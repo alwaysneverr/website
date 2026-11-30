@@ -2705,7 +2705,12 @@
      {
       "id": "the-ultimates",
       "name": "The Ultimates",
-      "info": [],
+      "info": [
+       "Ultimate A: Has the powers of every character in Book 1.",
+       "Ultimate B: Wields every weapon in Book 2.",
+       "Ultimate C: Can temporarily turn the area around them into any world from Book 3, even parallel worlds, and fights with the advantages of each world.",
+       "Ultimate D: TBC"
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
@@ -6178,59 +6183,67 @@
     "intro": [],
     "entries": [
      {
-      "id": "er-doctor",
-      "name": "ER Doctor",
-      "info": [],
+      "id": "dr-alana",
+      "name": "Dr. Alana",
+      "info": [
+       "A normal ER doctor in Stick York City."
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
       "hidden": [],
-      "children": [],
-      "bare": true
+      "children": []
      },
      {
       "id": "h-izard",
       "name": "H-izard",
-      "info": [],
+      "info": [
+       "Alien race with regenerative powers.",
+       "Hunted exclusively by Project X for research, and fiercely defended by Dino \"Wrecker\" Saur the Sixth."
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
       "hidden": [],
-      "children": [],
-      "bare": true
+      "children": []
      },
      {
       "id": "nanobots",
       "name": "Nanobots",
-      "info": [],
+      "info": [
+       "Owned by a prodigy in Earthworld, Silver Wolf, they can heal even the tiniest cuts in record time.",
+       "Silver Wolf is actively hunted by Project X for this."
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
       "hidden": [],
-      "children": [],
-      "bare": true
+      "children": []
      },
      {
       "id": "anonymous-the-regenerative-healer",
       "name": "Anonymous the Regenerative Healer",
-      "info": [],
+      "info": [
+       "Due to Project X hunting healers, this person has cloaked themselves in secrecy and travels around Earthworld to heal people.",
+       "It's possible that this is John van Heal, or his disciple."
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
       "hidden": [],
-      "children": [],
-      "bare": true
+      "children": []
      },
      {
       "id": "john-van-heal",
       "name": "John Van Heal",
-      "info": [],
+      "info": [
+       "The healer of the Six, he can do miraculous things that border on breaking reality, but he always goes missing for decades or centuries at a time."
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
       "hidden": [],
-      "children": [],
-      "bare": true
+      "children": []
      }
     ],
     "groups": []
@@ -6388,7 +6401,9 @@
      {
       "id": "ancient-ones",
       "name": "Ancient Ones",
-      "info": [],
+      "info": [
+       "An immortal writer couple, they have powers to rewrite reality itself, but ever since a tragedy involving their son, they have lived secluded from everything, living a peaceful life."
+      ],
       "quote": [],
       "attribution": null,
       "skills": [],
