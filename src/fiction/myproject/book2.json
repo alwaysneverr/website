@@ -330,7 +330,8 @@
       "name": "The Infinity",
       "info": [
        "Wielded by Ned \"Nothingness\" Neverbrau, No. 1 of the 7 Great Swordsmen",
-       "He found the sword in his backyard after a meteor shower hit his city"
+       "He found the sword in his backyard after a meteor shower hit his city",
+       "Forged by the Unknown Sword-maker from a metal that was one of the Creator's Gifts"
       ],
       "danger": "",
       "availability": "",
@@ -348,7 +349,8 @@
       "name": "The Minnesota Twin",
       "info": [
        "Owned by Rain \"One Eyed Double Berserker\" Poschyte, No. 4 of the 7 Great Swordsmen",
-       "A dual big sword, held with his four hands"
+       "A dual big sword, held with his four hands",
+       "Made together with The Invisible Twin, as a pair"
       ],
       "danger": "",
       "availability": "",
@@ -359,7 +361,482 @@
       "name": "The Invisible Twin",
       "info": [
        "Wielded by Wright \"Wicked\" Wilkinson, No. 5 of the 7 Great Swordsmen",
-       "The sword is famously invisible and cannot be perceived by any means, except if its owner allow you to see it"
+       "The sword is famously invisible and cannot be perceived by any means, except if its owner allow you to see it",
+       "Made together with The Minnesota Twin, as a pair"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     }
+    ]
+   },
+   {
+    "id": "100-good-swords",
+    "title": "100 Good Swords",
+    "intro": [
+     "The swords of the 100 Good Swordsmen, listed by their owners' rank."
+    ],
+    "entries": [
+     {
+      "id": "chain-blade",
+      "name": "Chain Blade",
+      "info": [
+       "Owned by \"Chain Reaper\", No. 1 of the 100 Good Swordsmen",
+       "A small necklace with a fang attached, which its owner can shapeshift into a big reaper-like blade",
+       "With it, Chain Reaper beat the former No. 1, Robert Mueller"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "shooting-star-sword",
+      "name": "Shooting Star Sword",
+      "info": [
+       "Owned by Robert \"Bob\" Mueller, No. 2 of the 100 Good Swordsmen",
+       "Made from a meteorite"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-lava-spewer",
+      "name": "The Lava Spewer",
+      "info": [
+       "Owned by Tobius Jackson, No. 3 of the 100 Good Swordsmen",
+       "Spews lava"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-sonic-swords",
+      "name": "The Sonic Swords",
+      "info": [
+       "Owned by Ronald Terusby, No. 4 of the 100 Good Swordsmen",
+       "Two swords that create a sonic beam when they touch, which disorients people"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "double-crescent",
+      "name": "Double Crescent",
+      "info": [
+       "Owned by Crescent Rain, No. 5 of the 100 Good Swordsmen",
+       "A big blade shaped like two crescent moons molded together",
+       "Its owner can generate energy into the blade through unknown means"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "comic-sword",
+      "name": "Comic Sword",
+      "info": [
+       "Owned by Chestnut Bell, No. 7 of the 100 Good Swordsmen",
+       "Comes with flashy background sounds and all"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "flash-rapier",
+      "name": "Flash Rapier",
+      "info": [
+       "Owned by @#$!@#$&@$ (read: Takk'har Saenta), No. 8 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "laser-saber",
+      "name": "Laser Saber",
+      "info": [
+       "Owned by Darth Sticker, No. 9 of the 100 Good Swordsmen",
+       "A dual laser saber"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-singing-sword",
+      "name": "The Singing Sword",
+      "info": [
+       "Owned by Marley, No. 10 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-mundane-thing",
+      "name": "The Mundane Thing",
+      "info": [
+       "Owned by Jon, No. 11 of the 100 Good Swordsmen",
+       "A normal sword"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-red-weasley",
+      "name": "The Red Weasley",
+      "info": [
+       "Owned by Ron, No. 12 of the 100 Good Swordsmen",
+       "Smaller than an actual sword, but pours out a red aura that lengthens it to a real sword's length"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-heavyweight",
+      "name": "The Heavyweight",
+      "info": [
+       "Owned by Ton, No. 13 of the 100 Good Swordsmen",
+       "A heavy-duty blade, basically a BFS, but much heavier",
+       "Wielded with momentum"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-misdirections",
+      "name": "The Misdirections",
+      "info": [
+       "Owned by Con, No. 14 of the 100 Good Swordsmen",
+       "Two daggers that she can throw and return back with an invisible string",
+       "In actuality, more like a kusarigama"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-escape-plan",
+      "name": "The Escape Plan",
+      "info": [
+       "Owned by Gon, No. 15 of the 100 Good Swordsmen",
+       "A regular... sword?",
+       "Able to cut through any bondage, but otherwise normal"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-quarter",
+      "name": "The Quarter",
+      "info": [
+       "Owned by Yon, No. 16 of the 100 Good Swordsmen",
+       "Four scythes that make a circle"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-cane-sword",
+      "name": "The Cane Sword",
+      "info": [
+       "Owned by \"J\", No. 17 of the 100 Good Swordsmen",
+       "Wielded with his imperfect slow-motion power"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-guilt-seeker",
+      "name": "The Guilt Seeker",
+      "info": [
+       "Owned by \"Law\", No. 18 of the 100 Good Swordsmen",
+       "Able to empower itself when the opponents it faces are dealing with guilt, or just general distress"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-air-staff",
+      "name": "The Air Staff",
+      "info": [
+       "Owned by \"Air\", No. 19 of the 100 Good Swordsmen",
+       "His airbending allowed him to be called a swordsman because it can cut many things"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-red-ire",
+      "name": "The Red Ire",
+      "info": [
+       "Owned by \"Wrath\", No. 20 of the 100 Good Swordsmen",
+       "Empowers itself from its wielder's own anger and anyone else that is angry in its vicinity"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-dragon-claws",
+      "name": "The Dragon Claws",
+      "info": [
+       "Owned by \"Dragon\", No. 21 of the 100 Good Swordsmen",
+       "Three-pronged weapon that looks like nothing you've ever seen",
+       "Made out of the Dragon's Claw"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-prejudice",
+      "name": "The Prejudice",
+      "info": [
+       "Owned by \"Pride\", No. 22 of the 100 Good Swordsmen",
+       "Empowers itself the more its wielder feels prideful, or anyone else within its vicinity that is prideful"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-deaths-reaper",
+      "name": "The Death's Reaper",
+      "info": [
+       "Owned by \"Death\", No. 23 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-flaming-broadswords",
+      "name": "The Flaming Broadswords",
+      "info": [
+       "Owned by \"Fire\", No. 24 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-baton-of-order",
+      "name": "The Baton of Order",
+      "info": [
+       "Owned by \"Order\", No. 25 of the 100 Good Swordsmen",
+       "Gives off a different power when there is chaos or when there is order",
+       "Is at its weakest when there is balance"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-golden-glory",
+      "name": "The Golden Glory",
+      "info": [
+       "Owned by \"Greed\", No. 27 of the 100 Good Swordsmen",
+       "Made out of the most valuable metal in the universe, possibly the same one as the Infinity"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-coin",
+      "name": "The Coin",
+      "info": [
+       "Owned by \"Judge\", No. 29 of the 100 Good Swordsmen",
+       "A coin that can be flipped to reveal a golden sword, or a hammer, whenever it is in the vicinity of a guilty person",
+       "The Decider's Hammer: the name of the hammer that can appear when the coin is tossed. Looks like a judge's hammer"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "giants-last",
+      "name": "Giant's Last",
+      "info": [
+       "Owned by Zach, No. 31 of the 100 Good Swordsmen",
+       "A big sword, taken from the ruins of Sticktartica"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-spirit-ice",
+      "name": "The Spirit Ice",
+      "info": [
+       "Owned by \"Water\", No. 32 of the 100 Good Swordsmen",
+       "The blade is made entirely out of water and kept safe in a scabbard-like container",
+       "The water is taken straight from the spiritual world, bestowed to her when she was chosen as representative"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-scale",
+      "name": "The Scale",
+      "info": [
+       "Owned by \"Justicia\", No. 33 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-sword-of-conflict",
+      "name": "The Sword of Conflict",
+      "info": [
+       "Owned by \"War\", No. 34 of the 100 Good Swordsmen",
+       "It lengthens itself while conflict is happening, reaching up to 20 feet in length",
+       "The aspect of War itself grows while the sword is growing, making him look normal while carrying the big sword"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-stone-sword",
+      "name": "The Stone Sword",
+      "info": [
+       "Owned by \"Cockatrice\", No. 36 of the 100 Good Swordsmen",
+       "Petrifying effect on hit, can be resisted"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-seducer-sword",
+      "name": "The Seducer Sword",
+      "info": [
+       "Owned by \"Lust\", No. 37 of the 100 Good Swordsmen",
+       "May have an interesting effect when the wielder is facing someone that is attracted to her",
+       "Possibly lowering their reaction time or making them unwilling to hit its wielder"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-guillotine-blade",
+      "name": "The Guillotine Blade",
+      "info": [
+       "Owned by \"Executioner\", No. 38 of the 100 Good Swordsmen",
+       "Taken straight from a guillotine"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-bone-of-the-famished",
+      "name": "The Bone of the Famished",
+      "info": [
+       "Owned by \"Famine\", No. 40 of the 100 Good Swordsmen",
+       "Summons skeletons of those who died from famine as the aspect of Famine pulls out their sword"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-earth-warhammer",
+      "name": "The Earth Warhammer",
+      "info": [
+       "Owned by \"Earth\", No. 41 of the 100 Good Swordsmen",
+       "Its owner is also an actually good sword combatant, but was forced to use the warhammer because of the prideful Earth Kingdom's mandate"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "3-twins-katana",
+      "name": "3 Twins Katana",
+      "info": [
+       "Owned by Rick Grimes, No. 42 of the 100 Good Swordsmen",
+       "Six katanas, in three pairs",
+       "Wielded alongside two big shields"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-jealous-javelin",
+      "name": "The Jealous Javelin",
+      "info": [
+       "Owned by \"Envy\", No. 45 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-plague-sword",
+      "name": "The Plague Sword",
+      "info": [
+       "Owned by \"Pestilence\", No. 47 of the 100 Good Swordsmen",
+       "Rumored to be stronger now since the outbreak of the CZ virus"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-unseen",
+      "name": "The Unseen",
+      "info": [
+       "Owned by Xetix, No. 55 of the 100 Good Swordsmen",
+       "One of the fastest swords in the world"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-hand-of-tou-lou",
+      "name": "The Hand of Tou-Lou",
+      "info": [
+       "Owned by Taya \"Roller\" Martinez, No. 69 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-daisho",
+      "name": "The Daisho",
+      "info": [
+       "Owned by Xaxa, No. 78 of the 100 Good Swordsmen"
+      ],
+      "danger": "",
+      "availability": "",
+      "skills": []
+     },
+     {
+      "id": "the-chain-sword",
+      "name": "The Chain Sword",
+      "info": [
+       "Owned by Larry Chain, No. 86 of the 100 Good Swordsmen"
       ],
       "danger": "",
       "availability": "",
