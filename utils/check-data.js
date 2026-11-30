@@ -56,7 +56,7 @@ const entry = z.strictObject({
   hidden: z.array(hidden),
   children: lines,
   edit: edit.optional(),
-  rank: z.number().int().positive().optional(), // the 100 Good Swordsmen's rank, shown small under the name
+  rank: z.number().int().positive().optional(), // a swordsman's rank (100 Good or 7 Great), shown small under the name
   bare: z.literal(true).optional(),
 });
 

@@ -1759,7 +1759,8 @@
         }
        ],
        "usesHidden": []
-      }
+      },
+      "rank": 17
      },
      {
       "id": "kiteman",
@@ -2156,7 +2157,8 @@
         }
        ],
        "usesHidden": []
-      }
+      },
+      "rank": 1
      },
      {
       "id": "oneil-o-scherjarsky",
@@ -2687,7 +2689,8 @@
         }
        ],
        "usesHidden": []
-      }
+      },
+      "rank": 2
      },
      {
       "id": "transform-er",
@@ -2842,7 +2845,8 @@
         }
        ],
        "usesHidden": []
-      }
+      },
+      "rank": 5
      },
      {
       "id": "xetix",
@@ -2948,7 +2952,8 @@
         }
        ],
        "usesHidden": []
-      }
+      },
+      "rank": 55
      },
      {
       "id": "yui",
@@ -3107,7 +3112,8 @@
         }
        ],
        "usesHidden": []
-      }
+      },
+      "rank": 31
      }
     ],
     "groups": []

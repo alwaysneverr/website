@@ -40,7 +40,7 @@ font: "allerta-stencil"
             <span class="cbook-name__tab{% if ancient %} ancient-script{% endif %}" aria-hidden="true">{{ cb.monogram(shown) }}</span>
             <span class="cbook-name__text">
               <span class="cbook-name__name">{% if ancient %}{{ cb.script(shown) }}{% else %}{{ shown | magika | safe }}{% endif %}</span>
-              {% if e.edit and e.edit.power %}<span class="cbook-name__power">{{ e.edit.power }}</span>{% elif e.rank %}<span class="cbook-name__power">No. {{ e.rank }}</span>{% endif %}
+              {% if e.edit and e.edit.power %}<span class="cbook-name__power">{% if e.rank %}No. {{ e.rank }} · {% endif %}{{ e.edit.power }}</span>{% elif e.rank %}<span class="cbook-name__power">No. {{ e.rank }}</span>{% endif %}
             </span>
           </a>
         </li>
