@@ -3733,7 +3733,6 @@
       "id": "zone-pawn-o",
       "name": "Zone Pawn-O",
       "info": [
-       "One of the 7 Great Swordsmen, no.7",
        "Owner of \"The Gun Katana\"",
        "Not only that the katana can shoot bullets like a gun, the katana's base material are known to be the hardest material in the world",
        "His ridiculous looking katana and its name make him at first ridiculed and underestimated but since he has beaten dozens of high-ranking member of the 100 Good Swordsmen who tried to defeat him in order to get his gilded position as the 7 Great Swordsmen"
@@ -3781,13 +3780,13 @@
        }
       ],
       "hidden": [],
-      "children": []
+      "children": [],
+      "rank": 7
      },
      {
       "id": "ray-boink",
       "name": "Ray Boink",
       "info": [
-       "One of the 7 Great Swordsmen, no.6",
        "Owner of the \"10 Tornado Blade\"",
        "\"10 Tornado Blade\" was a sword, known before as \"Tornado Sword\" before it was shattered",
        "It was shattered, rumouredly, by the previous owner of the blade, Tor N., who fought one of the lost legendary swordsmen, the Bladedancer."
@@ -3833,13 +3832,13 @@
        }
       ],
       "hidden": [],
-      "children": []
+      "children": [],
+      "rank": 6
      },
      {
       "id": "rain-poschyte",
       "name": "Rain Poschyte",
       "info": [
-       "One of the 7 Great Swordsmen, no.4",
        "Owner of the \"Minnesota Twin\", one of the 7 Great Swords",
        "Also known as OEDB or \"One Eyed Double Berserker\"",
        "An alien, he was the perpetrator of the heinous attack that resulted in the death of 90 out of the 100 of the epynomous \"100 Good Swordsmen\". With his dual big sword that he held with his four hands, he slayed all of them until he was stopped by the defense of Crescent Rain's block and Rick Grimes's shield. 4 out of the 94 people in the attack survived, the remaining 6 were not there during the attack, some were fighting each other, while other remain unknown."
@@ -3892,13 +3891,13 @@
         "text": "Gain 2 turns attacking"
        }
       ],
-      "children": []
+      "children": [],
+      "rank": 4
      },
      {
       "id": "blake-jefferson",
       "name": "Blake Jefferson",
       "info": [
-       "One of the 7 Great Swordsmen, no.3",
        "Ate the Weapon Fruit blade version",
        "Thought it was a cookie or biscuit",
        "The only swordsmen who doesn't own a sword, because he can turn parts of his body, or his entire body, into a blade."
@@ -3944,7 +3943,8 @@
        }
       ],
       "hidden": [],
-      "children": []
+      "children": [],
+      "rank": 3
      }
     ],
     "groups": []
@@ -7113,7 +7113,7 @@
         "info": [
          "Former no. 1",
          "Male",
-         "A skilled swordsman with a meteorite made sword named Shooting Star Sword",
+         "A skilled swordsman with a meteorite-made sword named Shooting Star Sword",
          "Lives in Germany, Earthworld"
         ],
         "quote": [],
@@ -7129,7 +7129,7 @@
         "info": [
          "Male",
          "The Lava Spewer, that spews lava",
-         "He invented an anti-lava boots",
+         "He invented anti-lava boots",
          "Lives in his lair inside an active volcano mountain in Mountainworld"
         ],
         "quote": [],
@@ -7175,7 +7175,7 @@
         "rank": 7,
         "info": [
          "Female",
-         "Lives in the edge of 616W",
+         "Lives on the edge of 616W",
          "Owns a Comic Sword, with flashy background sounds and all"
         ],
         "quote": [],
@@ -7240,7 +7240,7 @@
          "Part of the sextuplet",
          "Sixth of his siblings to be born",
          "The Red Weasley",
-         "Smaller than actual sword, but outpouring red aura that lengthened it to a real sword's length"
+         "Smaller than an actual sword, but pours out a red aura that lengthens it to a real sword's length"
         ],
         "quote": [],
         "attribution": null,
@@ -7257,7 +7257,7 @@
          "Part of the sextuplet",
          "Third of his siblings to be born",
          "The Heavyweight",
-         "A heavy-duty blade, basically BFS, but much more weighty",
+         "A heavy-duty blade, basically a BFS, but much heavier",
          "Uses momentum to wield, very skilled"
         ],
         "quote": [],
@@ -7294,7 +7294,7 @@
          "Fifth of his siblings to be born",
          "The Escape Plan",
          "A regular... sword?",
-         "Able to cut through any bondage, but otherwise normal. skilled combatant"
+         "Able to cut through any bondage, but otherwise normal. Skilled combatant"
         ],
         "quote": [],
         "attribution": null,
@@ -7311,7 +7311,7 @@
          "Part of the sextuplet",
          "Fourth of her siblings to be born",
          "The Quarter",
-         "Four scythes that makes a circle",
+         "Four scythes that make a circle",
          "Blade dancer most likely"
         ],
         "quote": [],
@@ -7328,8 +7328,8 @@
          "Male",
          "One of the Fifth Law",
          "The Guilt Seeker",
-         "Able to empower itself when the opponents it faced are dealing with guilt, or just general distress",
-         "Generally disliked since he always tried to mindgame his opponent to empower himself"
+         "Able to empower itself when the opponents it faces are dealing with guilt, or just general distress",
+         "Generally disliked since he always tries to mind-game his opponents to empower himself"
         ],
         "quote": [],
         "attribution": null,
@@ -7346,7 +7346,7 @@
          "One of the Elements",
          "The Air Staff",
          "A representative of the Benderworld",
-         "His airbend allowed him to be called Swordsmen because of its ability to cut many things"
+         "His airbending allowed him to be called a swordsman because it can cut many things"
         ],
         "quote": [],
         "attribution": null,
@@ -7362,7 +7362,7 @@
          "Male",
          "One of the Deadly Sins",
          "The Red Ire",
-         "Empower itself from its wielder own anger and anyone else that is angry in its vicinity",
+         "Empowers itself from its wielder's own anger and anyone else that is angry in its vicinity",
          "Strongest swordsman representative from Hell"
         ],
         "quote": [],
@@ -7379,9 +7379,9 @@
          "Beast",
          "One of the Six Beasts of Apocalypse",
          "The Dragon Claws",
-         "Three pronged weapon that looked like nothing you've ever seen",
+         "Three-pronged weapon that looks like nothing you've ever seen",
          "Made out of the Dragon's Claw",
-         "Leader of the representative of Apocalypse"
+         "Leader of the representatives of the Apocalypse"
         ],
         "quote": [],
         "attribution": null,
@@ -7397,7 +7397,7 @@
          "Shapeshifter, genderless",
          "One of the Deadly Sins",
          "The Prejudice",
-         "Empower itself the more its wielder feel prideful, or anyone else within its vicinity that is prideful",
+         "Empowers itself the more its wielder feels prideful, or anyone else within its vicinity that is prideful",
          "Second strongest swordsman representative from Hell",
          "Rumored to be actually stronger than \"Wrath\""
         ],
@@ -7415,8 +7415,8 @@
          "Unknown",
          "One of the Horsemen of the Apocalypse",
          "The Death's Reaper",
-         "Mysterious beings that allow itself to manifests so the Apocalypse have more representative",
-         "Unable to die, but when this form is defeated, it dissipate and somehow will return an undeterminate amount of time later"
+         "Mysterious beings that allow themselves to manifest so the Apocalypse has more representatives",
+         "Unable to die, but when this form is defeated, it dissipates and will somehow return an indeterminate amount of time later"
         ],
         "quote": [],
         "attribution": null,
@@ -7449,7 +7449,7 @@
          "Male",
          "One of the Fifth Law",
          "The Baton of Order",
-         "Gives off different power when there are chaos or there are order",
+         "Gives off a different power when there is chaos or when there is order",
          "Is at its weakest when there is balance"
         ],
         "quote": [],
@@ -7481,8 +7481,8 @@
         "rank": 28,
         "info": [
          "Beast, obviously",
-         "One of the Six Beast of Apocalypse",
-         "The group consider his claws as the \"official weapon\"",
+         "One of the Six Beasts of Apocalypse",
+         "The group considers his claws as the \"official weapon\"",
          "Has ten horns"
         ],
         "quote": [],
@@ -7499,8 +7499,8 @@
          "One of the Fifth Law",
          "The Coin/the Decider's Hammer",
          "Still WIP",
-         "The Coin: a coin that can be flipped to reveal a golden sword, or a hammer, whenever it was in the vicinity of a guilty person",
-         "The Decider's Hammer: the name of the hammer that can appear when the coin is tossed. looked like a Judge's hammer"
+         "The Coin: a coin that can be flipped to reveal a golden sword, or a hammer, whenever it is in the vicinity of a guilty person",
+         "The Decider's Hammer: the name of the hammer that can appear when the coin is tossed. Looks like a judge's hammer"
         ],
         "quote": [],
         "attribution": null,
@@ -7517,9 +7517,9 @@
          "One of the Elements",
          "The Spirit Ice",
          "A representative of the Benderworld",
-         "The blade are entirely made out of water and kept safe in a scabbard-like container",
-         "The water are taken straight from the spiritual world, bestowed to her when she was chosen as representative",
-         "Rumored to be involved with another member of the representative"
+         "The blade is made entirely out of water and kept safe in a scabbard-like container",
+         "The water is taken straight from the spiritual world, bestowed to her when she was chosen as representative",
+         "Rumored to be involved with another member of the representatives"
         ],
         "quote": [],
         "attribution": null,
@@ -7549,7 +7549,7 @@
         "info": [
          "One of the Horsemen of the Apocalypse",
          "The Sword of Conflict",
-         "It lengthened itself while conflict is happening, reaching up to 20 feet in length",
+         "It lengthens itself while conflict is happening, reaching up to 20 feet in length",
          "The aspect of War itself grows while the sword is growing, making him look normal while carrying the big sword"
         ],
         "quote": [],
@@ -7564,7 +7564,7 @@
         "rank": 36,
         "info": [
          "Beast",
-         "One of the Six Beast of Apocalypse",
+         "One of the Six Beasts of Apocalypse",
          "The Stone Sword",
          "Petrifying effect on hit, can be resisted",
          "Is actually blinded"
@@ -7584,8 +7584,8 @@
          "One of the Deadly Sins",
          "The Seducer Sword",
          "May have an interesting effect when the wielder is facing someone that is attracted to her",
-         "Possibly lowering their reaction time or make them unwilling to hit their wielder",
-         "Most of the people she has fought so far is attracted to her, but some can shook the effects away"
+         "Possibly lowering their reaction time or making them unwilling to hit its wielder",
+         "Most of the people she has fought so far are attracted to her, but some can shake the effects off"
         ],
         "quote": [],
         "attribution": null,
@@ -7617,7 +7617,7 @@
         "info": [
          "One of the Horsemen of the Apocalypse",
          "The Bone of the Famished",
-         "Summon skeletons of those that die from famine as the aspect of Famine pulls out their sword"
+         "Summons skeletons of those who died from famine as the aspect of Famine pulls out their sword"
         ],
         "quote": [],
         "attribution": null,
@@ -7634,7 +7634,7 @@
          "One of the Elements",
          "The Earth Warhammer",
          "Also an actually good sword combatant, but was forced to use the warhammer because of the prideful Earth Kingdom's mandate",
-         "Rumored to be involved with one of the representative"
+         "Rumored to be involved with one of the representatives"
         ],
         "quote": [],
         "attribution": null,
@@ -7648,7 +7648,7 @@
         "rank": 43,
         "info": [
          "Beast",
-         "One of the Six Beast of Apocalypse"
+         "One of the Six Beasts of Apocalypse"
         ],
         "quote": [],
         "attribution": null,
@@ -7677,7 +7677,7 @@
         "rank": 46,
         "info": [
          "Beast",
-         "One of the Six Beast of Apocalypse",
+         "One of the Six Beasts of Apocalypse",
          "Has MANY faces, almost like an entire tribe to itself",
          "Carries many swords as well, unnamed"
         ],
@@ -7688,14 +7688,14 @@
         "children": []
        },
        {
-        "id": "pestillence",
-        "name": "\"Pestillence\"",
+        "id": "pestilence",
+        "name": "\"Pestilence\"",
         "rank": 47,
         "info": [
          "Unknown",
          "One of the Horsemen of the Apocalypse",
          "The Plague Sword",
-         "Rumored to be stronger now since the breakout of CZ virus"
+         "Rumored to be stronger now since the outbreak of the CZ virus"
         ],
         "quote": [],
         "attribution": null,
@@ -7708,7 +7708,7 @@
         "name": "\"The Locust\"",
         "rank": 49,
         "info": [
-         "One of the Six Beast of Apocalypse"
+         "One of the Six Beasts of Apocalypse"
         ],
         "quote": [],
         "attribution": null,
@@ -7735,7 +7735,7 @@
         "name": "\"Sloth\"",
         "rank": 70,
         "info": [
-         "One of the Deadly Sins,"
+         "One of the Deadly Sins"
         ],
         "quote": [],
         "attribution": null,
