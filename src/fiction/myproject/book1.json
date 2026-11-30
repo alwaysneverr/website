@@ -6844,265 +6844,913 @@
    {
     "id": "100-good-swordsmen",
     "title": "100 Good Swordsmen",
-    "subtitle": "10 Survivors of the Attack by Rain Poschyte",
+    "subtitle": null,
     "intro": [],
-    "entries": [
+    "entries": [],
+    "groups": [
      {
-      "id": "larry-chain",
-      "name": "Larry Chain",
-      "info": [
-       "No.86"
-      ],
-      "quote": [],
-      "attribution": null,
-      "skills": [
+      "id": "survivors-of-the-attack",
+      "title": "10 Survivors of the Attack by Rain Poschyte",
+      "intro": [],
+      "entries": [
        {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
+        "id": "larry-chain",
+        "name": "Larry Chain",
+        "info": [],
+        "quote": [],
+        "attribution": null,
+        "skills": [
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         }
+        ],
+        "hidden": [],
+        "children": [],
+        "rank": 86
        },
        {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
+        "id": "crescent-rain",
+        "name": "Crescent Rain",
+        "info": [
+         "One of the top five swordsman who survived the attack. His sword, the Double Crescent, is a big blade that shaped like two moon crescent molded together. He was able to generate energy to his blade through unknown means."
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [
+         {
+          "name": "Crescent Slash",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "Crescent Shield",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "The Flying Crescent",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "Two Moons",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         }
+        ],
+        "hidden": [],
+        "children": [],
+        "rank": 5
        },
        {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
+        "id": "chain-reaper",
+        "name": "\"Chain Reaper\"",
+        "info": [
+         "The number one swordsman, they owned the \"Chain Blade\". A small necklace with a fang attached that they can shapeshift into big reaper-like blade. Their blade in conjuction with their speed managed to beat the former number one swordsman, Robert Mueller."
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [
+         {
+          "name": "Chain Slash",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "The Reaper",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "Shapeshift",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "Reaper of Chains",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         }
+        ],
+        "hidden": [],
+        "children": [],
+        "rank": 1
        },
        {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
+        "id": "darth-sticker",
+        "name": "Darth Sticker",
+        "info": [
+         "One of the top 10 swordsman, he owned the laser saber he was one of the resurrected of Hell, and serve the Lords of Hell. He was also a good translator and understands over 100+ languages."
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         }
+        ],
+        "hidden": [],
+        "children": [],
+        "rank": 9
+       },
+       {
+        "id": "xaxa",
+        "name": "Xaxa",
+        "info": [],
+        "quote": [],
+        "attribution": null,
+        "skills": [
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         }
+        ],
+        "hidden": [],
+        "children": [],
+        "rank": 78
+       },
+       {
+        "id": "taya-roller-martinez",
+        "name": "Taya \"Roller\" Martinez",
+        "info": [],
+        "quote": [],
+        "attribution": null,
+        "skills": [
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         },
+         {
+          "name": "",
+          "meta": [],
+          "mark": null,
+          "text": [],
+          "children": []
+         }
+        ],
+        "hidden": [],
+        "children": [],
+        "rank": 69
        }
-      ],
-      "hidden": [],
-      "children": []
+      ]
      },
      {
-      "id": "crescent-rain",
-      "name": "Crescent Rain",
-      "info": [
-       "No.5",
-       "One of the top five swordsman who survived the attack. His sword, the Double Crescent, is a big blade that shaped like two moon crescent molded together. He was able to generate energy to his blade through unknown means."
-      ],
-      "quote": [],
-      "attribution": null,
-      "skills": [
+      "id": "late-swordsmen",
+      "title": "Late Swordsmen",
+      "intro": [],
+      "entries": [
        {
-        "name": "Crescent Slash",
-        "meta": [],
-        "mark": null,
-        "text": [],
+        "id": "robert-bob-mueller",
+        "name": "Robert \"Bob\" Mueller",
+        "rank": 2,
+        "info": [
+         "Former no. 1",
+         "Male",
+         "A skilled swordsman with a meteorite made sword named Shooting Star Sword",
+         "Lives in Germany, Earthworld"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
         "children": []
        },
        {
-        "name": "Crescent Shield",
-        "meta": [],
-        "mark": null,
-        "text": [],
+        "id": "tobius-jackson",
+        "name": "Tobius Jackson",
+        "rank": 3,
+        "info": [
+         "Male",
+         "The Lava Spewer, that spews lava",
+         "He invented an anti-lava boots",
+         "Lives in his lair inside an active volcano mountain in Mountainworld"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
         "children": []
        },
        {
-        "name": "The Flying Crescent",
-        "meta": [],
-        "mark": null,
-        "text": [],
+        "id": "ronald-terusby",
+        "name": "Ronald Terusby",
+        "rank": 4,
+        "info": [
+         "Male",
+         "The Sonic Swords",
+         "Can create a sonic beam with the contact of his two swords, which disorients people",
+         "Audiophile"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
         "children": []
        },
        {
-        "name": "Two Moons",
-        "meta": [],
-        "mark": null,
-        "text": [],
+        "id": "gail-merien",
+        "name": "Gail Merien",
+        "rank": 6,
+        "info": [
+         "Female?",
+         "Crescent affair partner?",
+         "Normal sword, but still named, and also skilled combatant"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "chestnut-bell",
+        "name": "Chestnut Bell",
+        "rank": 7,
+        "info": [
+         "Female",
+         "Lives in the edge of 616W",
+         "Owns a Comic Sword, with flashy background sounds and all"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "takk-har-saenta",
+        "name": "@#$!@#$&@$ (read: Takk'har Saenta)",
+        "rank": 8,
+        "info": [
+         "Genderless",
+         "An alien with the Flash Rapier",
+         "Lives in a starship with the same unintelligible name"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "marley",
+        "name": "Marley",
+        "rank": 10,
+        "info": [
+         "Female",
+         "The Singing Sword (???)",
+         "Probably bladedancer"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "jon",
+        "name": "Jon",
+        "rank": 11,
+        "info": [
+         "Male",
+         "Leader of the sextuplet",
+         "First of his siblings to be born",
+         "The Mundane Thing",
+         "Normal sword, skilled combatant"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "ron",
+        "name": "Ron",
+        "rank": 12,
+        "info": [
+         "Male",
+         "Part of the sextuplet",
+         "Sixth of his siblings to be born",
+         "The Red Weasley",
+         "Smaller than actual sword, but outpouring red aura that lengthened it to a real sword's length"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "ton",
+        "name": "Ton",
+        "rank": 13,
+        "info": [
+         "Male",
+         "Part of the sextuplet",
+         "Third of his siblings to be born",
+         "The Heavyweight",
+         "A heavy-duty blade, basically BFS, but much more weighty",
+         "Uses momentum to wield, very skilled"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "con",
+        "name": "Con",
+        "rank": 14,
+        "info": [
+         "Female",
+         "Part of the sextuplet",
+         "Second of her siblings to be born",
+         "The Misdirections",
+         "Two daggers that she can throw and return back with an invisible string",
+         "In actuality, more like a kusarigama"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "gon",
+        "name": "Gon",
+        "rank": 15,
+        "info": [
+         "Male",
+         "Part of the sextuplet",
+         "Fifth of his siblings to be born",
+         "The Escape Plan",
+         "A regular... sword?",
+         "Able to cut through any bondage, but otherwise normal. skilled combatant"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "yon",
+        "name": "Yon",
+        "rank": 16,
+        "info": [
+         "Female",
+         "Part of the sextuplet",
+         "Fourth of her siblings to be born",
+         "The Quarter",
+         "Four scythes that makes a circle",
+         "Blade dancer most likely"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "law",
+        "name": "\"Law\"",
+        "rank": 18,
+        "info": [
+         "Male",
+         "One of the Fifth Law",
+         "The Guilt Seeker",
+         "Able to empower itself when the opponents it faced are dealing with guilt, or just general distress",
+         "Generally disliked since he always tried to mindgame his opponent to empower himself"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "air",
+        "name": "\"Air\"",
+        "rank": 19,
+        "info": [
+         "Male",
+         "One of the Elements",
+         "The Air Staff",
+         "A representative of the Benderworld",
+         "His airbend allowed him to be called Swordsmen because of its ability to cut many things"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "wrath",
+        "name": "\"Wrath\"",
+        "rank": 20,
+        "info": [
+         "Male",
+         "One of the Deadly Sins",
+         "The Red Ire",
+         "Empower itself from its wielder own anger and anyone else that is angry in its vicinity",
+         "Strongest swordsman representative from Hell"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "dragon",
+        "name": "\"Dragon\"",
+        "rank": 21,
+        "info": [
+         "Beast",
+         "One of the Six Beasts of Apocalypse",
+         "The Dragon Claws",
+         "Three pronged weapon that looked like nothing you've ever seen",
+         "Made out of the Dragon's Claw",
+         "Leader of the representative of Apocalypse"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "pride",
+        "name": "\"Pride\"",
+        "rank": 22,
+        "info": [
+         "Shapeshifter, genderless",
+         "One of the Deadly Sins",
+         "The Prejudice",
+         "Empower itself the more its wielder feel prideful, or anyone else within its vicinity that is prideful",
+         "Second strongest swordsman representative from Hell",
+         "Rumored to be actually stronger than \"Wrath\""
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "death",
+        "name": "\"Death\"",
+        "rank": 23,
+        "info": [
+         "Unknown",
+         "One of the Horsemen of the Apocalypse",
+         "The Death's Reaper",
+         "Mysterious beings that allow itself to manifests so the Apocalypse have more representative",
+         "Unable to die, but when this form is defeated, it dissipate and somehow will return an undeterminate amount of time later"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "fire",
+        "name": "\"Fire\"",
+        "rank": 24,
+        "info": [
+         "Female",
+         "One of the Elements",
+         "The Flaming Broadswords",
+         "A representative of the Benderworld",
+         "Rumored to be involved with another representative"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "order",
+        "name": "\"Order\"",
+        "rank": 25,
+        "info": [
+         "Male",
+         "One of the Fifth Law",
+         "The Baton of Order",
+         "Gives off different power when there are chaos or there are order",
+         "Is at its weakest when there is balance"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "greed",
+        "name": "\"Greed\"",
+        "rank": 27,
+        "info": [
+         "Male",
+         "One of the Deadly Sins",
+         "The Golden Glory",
+         "Made out of the most valuable metal in the universe, possibly the same one as the Infinity",
+         "Not the best combatant though."
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "beast",
+        "name": "\"Beast\"",
+        "rank": 28,
+        "info": [
+         "Beast, obviously",
+         "One of the Six Beast of Apocalypse",
+         "The group consider his claws as the \"official weapon\"",
+         "Has ten horns"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "judge",
+        "name": "\"Judge\"",
+        "rank": 29,
+        "info": [
+         "One of the Fifth Law",
+         "The Coin/the Decider's Hammer",
+         "Still WIP",
+         "The Coin: a coin that can be flipped to reveal a golden sword, or a hammer, whenever it was in the vicinity of a guilty person",
+         "The Decider's Hammer: the name of the hammer that can appear when the coin is tossed. looked like a Judge's hammer"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "water",
+        "name": "\"Water\"",
+        "rank": 32,
+        "info": [
+         "Female",
+         "One of the Elements",
+         "The Spirit Ice",
+         "A representative of the Benderworld",
+         "The blade are entirely made out of water and kept safe in a scabbard-like container",
+         "The water are taken straight from the spiritual world, bestowed to her when she was chosen as representative",
+         "Rumored to be involved with another member of the representative"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "justicia",
+        "name": "\"Justicia\"",
+        "rank": 33,
+        "info": [
+         "Female",
+         "One of the Fifth Law",
+         "The Scale/the Justice Scale? Justice Sword?"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "war",
+        "name": "\"War\"",
+        "rank": 34,
+        "info": [
+         "One of the Horsemen of the Apocalypse",
+         "The Sword of Conflict",
+         "It lengthened itself while conflict is happening, reaching up to 20 feet in length",
+         "The aspect of War itself grows while the sword is growing, making him look normal while carrying the big sword"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "cockatrice",
+        "name": "\"Cockatrice\"",
+        "rank": 36,
+        "info": [
+         "Beast",
+         "One of the Six Beast of Apocalypse",
+         "The Stone Sword",
+         "Petrifying effect on hit, can be resisted",
+         "Is actually blinded"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "lust",
+        "name": "\"Lust\"",
+        "rank": 37,
+        "info": [
+         "Female",
+         "One of the Deadly Sins",
+         "The Seducer Sword",
+         "May have an interesting effect when the wielder is facing someone that is attracted to her",
+         "Possibly lowering their reaction time or make them unwilling to hit their wielder",
+         "Most of the people she has fought so far is attracted to her, but some can shook the effects away"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "executioner",
+        "name": "\"Executioner\"",
+        "rank": 38,
+        "info": [
+         "Male",
+         "One of the Fifth Law",
+         "The Guillotine Blade",
+         "Taken straight from a guillotine",
+         "Massive stature"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "famine",
+        "name": "\"Famine\"",
+        "rank": 40,
+        "info": [
+         "One of the Horsemen of the Apocalypse",
+         "The Bone of the Famished",
+         "Summon skeletons of those that die from famine as the aspect of Famine pulls out their sword"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "earth",
+        "name": "\"Earth\"",
+        "rank": 41,
+        "info": [
+         "Male",
+         "One of the Elements",
+         "The Earth Warhammer",
+         "Also an actually good sword combatant, but was forced to use the warhammer because of the prideful Earth Kingdom's mandate",
+         "Rumored to be involved with one of the representative"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "behemoth",
+        "name": "\"Behemoth\"",
+        "rank": 43,
+        "info": [
+         "Beast",
+         "One of the Six Beast of Apocalypse"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "envy",
+        "name": "\"Envy\"",
+        "rank": 45,
+        "info": [
+         "Female",
+         "One of the Deadly Sins",
+         "The Jealous Javelin"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "gog-and-magog",
+        "name": "\"Gog and Magog\"",
+        "rank": 46,
+        "info": [
+         "Beast",
+         "One of the Six Beast of Apocalypse",
+         "Has MANY faces, almost like an entire tribe to itself",
+         "Carries many swords as well, unnamed"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "pestillence",
+        "name": "\"Pestillence\"",
+        "rank": 47,
+        "info": [
+         "Unknown",
+         "One of the Horsemen of the Apocalypse",
+         "The Plague Sword",
+         "Rumored to be stronger now since the breakout of CZ virus"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "the-locust",
+        "name": "\"The Locust\"",
+        "rank": 49,
+        "info": [
+         "One of the Six Beast of Apocalypse"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "gluttony",
+        "name": "\"Gluttony\"",
+        "rank": 58,
+        "info": [
+         "Male",
+         "One of the Deadly Sins"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
+        "children": []
+       },
+       {
+        "id": "sloth",
+        "name": "\"Sloth\"",
+        "rank": 70,
+        "info": [
+         "One of the Deadly Sins,"
+        ],
+        "quote": [],
+        "attribution": null,
+        "skills": [],
+        "hidden": [],
         "children": []
        }
-      ],
-      "hidden": [],
-      "children": []
-     },
-     {
-      "id": "chain-reaper",
-      "name": "\"Chain Reaper\"",
-      "info": [
-       "No.1",
-       "The number one swordsman, they owned the \"Chain Blade\". A small necklace with a fang attached that they can shapeshift into big reaper-like blade. Their blade in conjuction with their speed managed to beat the former number one swordsman, Robert Mueller."
-      ],
-      "quote": [],
-      "attribution": null,
-      "skills": [
-       {
-        "name": "Chain Slash",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "The Reaper",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "Shapeshift",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "Reaper of Chains",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       }
-      ],
-      "hidden": [],
-      "children": []
-     },
-     {
-      "id": "darth-sticker",
-      "name": "Darth Sticker",
-      "info": [
-       "No.9",
-       "One of the top 10 swordsman, he owned the laser saber he was one of the resurrected of Hell, and serve the Lords of Hell. He was also a good translator and understands over 100+ languages."
-      ],
-      "quote": [],
-      "attribution": null,
-      "skills": [
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       }
-      ],
-      "hidden": [],
-      "children": []
-     },
-     {
-      "id": "xaxa",
-      "name": "Xaxa",
-      "info": [
-       "No.78"
-      ],
-      "quote": [],
-      "attribution": null,
-      "skills": [
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       }
-      ],
-      "hidden": [],
-      "children": []
-     },
-     {
-      "id": "taya-roller-martinez",
-      "name": "Taya \"Roller\" Martinez",
-      "info": [
-       "No.69"
-      ],
-      "quote": [],
-      "attribution": null,
-      "skills": [
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       },
-       {
-        "name": "",
-        "meta": [],
-        "mark": null,
-        "text": [],
-        "children": []
-       }
-      ],
-      "hidden": [],
-      "children": []
+      ]
      }
-    ],
-    "groups": []
+    ]
    }
   ],
   "counts": {
    "sections": 22,
-   "entries": 129
+   "entries": 168
   }
  }
 }
