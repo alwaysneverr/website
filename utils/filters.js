@@ -213,5 +213,51 @@ export default {
         const count = (re) => (plain.match(re) || []).length;
         const ownMarks = /^[“"‘「『]/.test(plain) || count(/”/g) > count(/“/g);
         return ownMarks ? text : `"${text}"`;
+    },
+    // Turns a play written as plain text into the screenplay markup play.css styles (used by layouts/play.njk).
+    // Blocks are separated by blank lines:
+    //   SCENE 1                  a scene heading: every line is centered
+    //   SETTING: A park bench.
+    //
+    //   > THE END <              centered text
+    //
+    //   THERESA                  a character in capitals, then their lines; (parentheticals) on their own line
+    //   (chuckles)
+    //   Oooh, wise words.
+    //
+    //   Anything else is action. Start a block with ! to force action (e.g. one that begins with a capitalized line).
+    // Wrapped lines are joined, so a paragraph can be broken across lines freely. The text is escaped, so it's safe
+    // to print with | safe.
+    screenplay: function (text) {
+        const isCue = (line) => /^[A-Z0-9][A-Z0-9 .'’&-]*( \([^)]*\))?$/.test(line) && /[A-Z]/.test(line);
+        const isParen = (line) => /^\(.*\)$/.test(line);
+        const p = (s, cls) => `  <p${cls ? ` class="${cls}"` : ''}>${escapeHtml(s)}</p>`;
+        const div = (cls, ps) => `<div class="${cls}">\n${ps.join('\n')}\n</div>`;
+        const blocks = String(text ?? '').replace(/\r\n?/g, '\n').split(/\n[ \t]*\n/)
+            .map((b) => b.split('\n').map((l) => l.trim()).filter(Boolean))
+            .filter((b) => b.length);
+        return blocks.map((lines) => {
+            const first = lines[0];
+            if (first.startsWith('!')) {
+                return div('action', [p([first.slice(1).trim(), ...lines.slice(1)].join(' '))]);
+            }
+            if (lines.length === 1 && /^>.*<$/.test(first)) {
+                return div('action centered', [p(first.slice(1, -1).trim())]);
+            }
+            if (/^SCENE\b/.test(first)) {
+                return div('dialog centered', lines.map((l) => p(l)));
+            }
+            if (lines.length > 1 && isCue(first)) {
+                const ps = [p(first, 'character')];
+                let speech = [];
+                const flush = () => { if (speech.length) ps.push(p(speech.join(' '))); speech = []; };
+                for (const line of lines.slice(1)) {
+                    if (isParen(line)) { flush(); ps.push(p(line, 'parenthetical')); } else speech.push(line);
+                }
+                flush();
+                return div('dialog', ps);
+            }
+            return div('action', [p(lines.join(' '))]);
+        }).join('\n');
     }
 }

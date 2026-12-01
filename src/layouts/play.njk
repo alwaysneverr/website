@@ -13,7 +13,19 @@ layout: empty
 <body>
     <div id="wrapper" class="screenplay">
         <nav class="play-return" aria-label="Back to fictions"><a href="/fiction/">← Return</a></nav>
-        {{ content | safe }}
+        {# The title page, from the front matter (playTitle, byline) #}
+        {% if playTitle %}
+        <div class="centered">
+          <p style="font-size: 50px;">{{ playTitle }}</p>
+          <br>
+          <p style="font-size: 25px;">{{ byline }}</p>
+        </div>
+        <br>
+        <br>
+        <br>
+        {% endif %}
+        {# The play itself is plain text; the screenplay filter (utils/filters.js) explains the format #}
+        {{ content | screenplay | safe }}
     </div>
     {% include "footer.njk" %}
 </body>

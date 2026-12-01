@@ -19,6 +19,19 @@
     text-underline-offset: 4px;
 }
 
+/* Chapter headings, written as "# Chapter 1" in creation.md: the same Cinzel lettering as the title.
+   Markdown adds a "#" permalink after each heading; the book doesn't show it. */
+.creation-text h1 {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 550;
+    font-style: normal;
+}
+
+.creation-text .direct-link {
+    display: none;
+}
+
 /* The original title, in Magika (Ancient Script), small beneath the translated heading */
 h1:has(+ .creation-original) {
     margin-bottom: 0.15em;

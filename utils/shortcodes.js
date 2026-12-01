@@ -171,5 +171,28 @@ export default {
     }
 
     return "";
+  },
+
+  // Book of Creation (src/fiction/creation.md). A Word the Creator speaks: shown in Magika with the
+  // English beneath. Usage: {% word "Centro" %}
+  word: function(text) {
+    return `<ruby class="creation-word"><span class="ancient-script" aria-hidden="true">${text}</span><rt>${text}</rt></ruby>`;
+  },
+
+  // A name left untranslated, in Magika only. Usage: {% magika "Eden" %}
+  // Not aria-hidden: the script is only a font over the plain letters, so screen readers still say the word.
+  magika: function(text) {
+    return `<span class="ancient-script">${text}</span>`;
+  },
+
+  // A translator's note marker. The note itself goes in the page's front matter (translatorNotes);
+  // markers are numbered in the order the notes are listed there. Usage: {% tn "deep" %}
+  tn: function(id) {
+    const notes = (this.ctx && this.ctx.translatorNotes) || [];
+    const index = notes.findIndex((n) => n.id === id);
+    if (index === -1) {
+      throw new Error(`tn: no translator's note with id "${id}" in translatorNotes (${this.page && this.page.inputPath})`);
+    }
+    return `<sup class="creation-tn-ref"><a href="#tn-${id}" id="tn-ref-${id}" aria-label="Translator's note ${index + 1}">${index + 1}</a></sup>`;
   }
 };

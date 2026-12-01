@@ -1,0 +1,58 @@
+---
+layout: empty
+---
+{# The Book of Creation's page (src/fiction/creation.md). The verses are written in Markdown there;
+   this layout adds the fonts, the title, the scribe's colophon and the translator's notes. #}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title or meta.title }}</title>
+
+    {% include "meta.njk" %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/main.scss">
+    <link rel="stylesheet" href="/assets/css/pages/creation.css">
+</head>
+
+<body>
+    <main class="container">
+        <nav class="creation-return" aria-label="Back to fictions">
+            <a href="/fiction/" class="cinzel-unique">← Return</a>
+        </nav>
+        <header>
+            <h1 class="cinzel-unique">Book of Creation.</h1>
+            <p class="creation-original ancient-script" aria-hidden="true">Book of Creation</p>
+        </header>
+
+        <div class="creation-text cardo-regular">
+            {{ content | safe }}
+        </div>
+
+        {# The scribe's closing line: written in Magika, so it is shown in the script with the English beneath #}
+        {% if colophon %}
+        <footer class="creation-colophon">
+            <p class="creation-colophon__original ancient-script" aria-hidden="true">{{ colophon }}</p>
+            <p class="creation-colophon__translation cardo-regular">{{ colophon }}</p>
+        </footer>
+        {% endif %}
+
+        {# The translator's notes: modern, so plain English only #}
+        {% if translatorNotes.length %}
+        <aside class="creation-notes" aria-labelledby="creation-notes-title">
+            <h2 class="creation-notes__title cinzel-unique" id="creation-notes-title">Translator's Notes</h2>
+            <ol>
+                {% for n in translatorNotes %}
+                <li id="tn-{{ n.id }}">{{ n.text }} <a href="#tn-ref-{{ n.id }}" class="creation-notes__back" aria-label="Back to the verse">↩</a></li>
+                {% endfor %}
+            </ol>
+        </aside>
+        {% endif %}
+    </main>
+
+    {% include "footer.njk" %}
+
+</body>
