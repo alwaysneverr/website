@@ -1,0 +1,48 @@
+---
+layout: empty
+---
+{# The Price of Magic: the review is Markdown in its page file. The essaySections filter (utils/filters.js) turns it
+   into the sections and highlighted quotes that madoka.css lays out over the 3D scene (visual.js). #}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% include "meta.njk" %}
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/assets/css/pages/madoka.css">
+    <script type="importmap">
+        {
+          "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
+          }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js" integrity="sha512-xi/RZRIF/S0hJ+yJJYuZ5yk6/8pCiRlEXZzoguSMl+vk2i3m6UjUO/WcZ11blRL/O+rnj94JRGwt/CHbc9+6EA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+
+    <canvas id="bg"></canvas>
+    <main>
+      <nav>
+        <div class="nav-items">
+          <a href="/reviews/">Back</a>
+        </div>
+        <div class="nav-items">
+          <div class="controls">
+            <button id="muteButton" class="mute-btn">
+              <span>Mute</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+      <header>
+        <h1>{{ title }}</h1>
+        <p>{{ subtitle }}</p>
+      </header>
+
+{{ content | markdown | essaySections | safe }}
+    </main>
+
+    <script type="module" src="/assets/js/modules/madoka/visual.js"></script>
+    <script type="module" src="/assets/js/modules/madoka/music.js"></script>
+</body>

@@ -214,6 +214,34 @@ export default {
         const ownMarks = /^[“"‘「『]/.test(plain) || count(/”/g) > count(/“/g);
         return ownMarks ? text : `"${text}"`;
     },
+    // The Price of Magic (layouts/madoka.njk): turns the review's rendered Markdown into the page's blocks.
+    // Each "## Heading" starts a <section> holding the paragraphs under it; "## (right) Heading" puts it on the
+    // right side (class "left", the name madoka.css uses). In a > quote, every paragraph is one highlighted line.
+    essaySections: function (html) {
+        const out = [];
+        let open = false;
+        const close = () => { if (open) out.push('</section>'); open = false; };
+        const re = /<blockquote>([\s\S]*?)<\/blockquote>|<h2>([\s\S]*?)<\/h2>|<p>([\s\S]*?)<\/p>|(\S[\s\S]*?)(?=<blockquote>|<h2>|<p>|$)/g;
+        for (const [, quote, heading, para, other] of String(html ?? '').matchAll(re)) {
+            if (other !== undefined) throw new Error(`essaySections: unexpected markup: ${other.slice(0, 80)}`);
+            if (quote !== undefined) {
+                close();
+                const lines = [...quote.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => `<p>${m[1]}</p>`);
+                out.push(`<blockquote>\n${lines.join('\n<br>\n<br>\n')}\n</blockquote>`);
+            } else if (heading !== undefined) {
+                close();
+                const right = /^\(right\)\s*/.test(heading);
+                out.push(right ? '<section class="left">' : '<section>');
+                out.push(`<h2>${heading.replace(/^\(right\)\s*/, '')}</h2>`);
+                open = true;
+            } else {
+                if (!open) throw new Error(`essaySections: a paragraph outside any section: ${para.slice(0, 80)}`);
+                out.push(`<p>${para}</p>`);
+            }
+        }
+        close();
+        return out.join('\n');
+    },
     // Turns a play written as plain text into the screenplay markup play.css styles (used by layouts/play.njk).
     // Blocks are separated by blank lines:
     //   SCENE 1                  a scene heading: every line is centered

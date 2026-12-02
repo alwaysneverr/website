@@ -2,12 +2,20 @@ import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.m
 import WebGL from 'https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/capabilities/WebGL.js';
 // import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
-// Scroll distance the cards' depths below line up with. Scroll is mapped onto it as a percentage,
-// so each card stays with its section however tall the layout makes the page.
-const SCROLL_DEPTH = 22000;
-// At 1920x1080, each card comes into view at the same point in the text as it did on the original layout.
-// Pairs of [share of the page scrolled, camera travel], with one stop per card.
-const FULL_HD_PATH = [[0, 0], [0.3392, 5900], [0.5106, 9000], [0.6103, 10870], [0.7736, 13980], [0.9057, 16450], [1, 18176]];
+// Each card arrives when a set point in the review crosses the middle of the screen, so it stays with its passage
+// on every screen size (measured on the original 1920x1080 layout). One stop per card:
+// [text block, how far it is from that block's top to the next block's top, camera travel].
+// Text blocks are the header, then every section and quote in <main>, counted from 0; adding or removing one
+// before a card's block shifts that card, so update the numbers if the review gains or loses a block.
+const CARD_STOPS = [
+  [9, 0.2465, 5900],   // Mami: "...That's too cruel!"
+  [13, 0.6827, 9000],  // Kyoko: "There is no room for regret once you wished for something"
+  [16, 0.3543, 10870], // Sayaka: "Be careful what you wishes for."
+  [20, 0.7415, 13980], // Homura: "If someone ever tells me..."
+  [24, 0.7362, 16450], // Madoka: "The animation is rough, but purposeful."
+];
+// Camera travel at the bottom of the page
+const END_TRAVEL = 18176;
 const FOV = 75;
 // Narrower screens widen the view until they can see this much to each side of centre.
 const MIN_HALF_WIDTH = Math.tan(THREE.MathUtils.degToRad(30));
@@ -155,20 +163,38 @@ if (WebGL.isWebGL2Available()) {
 
   // Scroll Animation
 
-  function cameraTravel(progress) {
-    // Toolbars leave a maximized 1080p browser shorter than 1080, so only the width has to match exactly
-    if (window.innerWidth !== 1920 || window.innerHeight > 1080) return progress * SCROLL_DEPTH;
+  const textBlocks = document.querySelectorAll('main > header, main > section, main > blockquote');
+  const pageTop = (el) => el.getBoundingClientRect().top + window.scrollY;
 
-    const clamped = THREE.MathUtils.clamp(progress, 0, 1);
-    const next = FULL_HD_PATH.findIndex(([share], i) => i > 0 && share >= clamped);
-    const [fromShare, fromTravel] = FULL_HD_PATH[next - 1];
-    const [toShare, toTravel] = FULL_HD_PATH[next];
-    return THREE.MathUtils.mapLinear(clamped, fromShare, toShare, fromTravel, toTravel);
+  // The scroll positions where each card arrives on this screen, as [scroll, camera travel] from the top of the page
+  // to the bottom. Read from the layout every time, so fonts loading or the window resizing can't leave them stale.
+  function cameraPath() {
+    const scrollable = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+    const path = [[0, 0]];
+    for (const [index, share, travel] of CARD_STOPS) {
+      const block = textBlocks[index];
+      if (!block) continue;
+      const top = pageTop(block);
+      const next = textBlocks[index + 1] ? pageTop(textBlocks[index + 1]) : top + block.offsetHeight;
+      const scroll = THREE.MathUtils.clamp(top + share * (next - top) - window.innerHeight / 2, 0, scrollable);
+      // Never move backwards, even if a block was removed and the stops are out of order
+      if (scroll > path[path.length - 1][0]) path.push([scroll, travel]);
+    }
+    path.push([Math.max(scrollable, path[path.length - 1][0] + 1), END_TRAVEL]);
+    return path;
+  }
+
+  function cameraTravel(scroll) {
+    const path = cameraPath();
+    const next = path.findIndex(([at], i) => i > 0 && at >= scroll);
+    if (next === -1) return END_TRAVEL;
+    const [fromScroll, fromTravel] = path[next - 1];
+    const [toScroll, toTravel] = path[next];
+    return THREE.MathUtils.mapLinear(Math.max(scroll, 0), fromScroll, toScroll, fromTravel, toTravel);
   }
 
   function moveCamera() {
-    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    const t = scrollable > 0 ? -cameraTravel(window.scrollY / scrollable) : 0;
+    const t = -cameraTravel(window.scrollY);
     moon.rotation.x += 0.05;
     moon.rotation.y += 0.075;
     moon.rotation.z += 0.05;
