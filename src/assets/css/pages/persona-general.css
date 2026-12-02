@@ -207,6 +207,28 @@ a {
   color: #23D7D7;
 }
 
+/*
+ * Nothing may be wider than the screen. The widths above are the sizes on screens with room for them; on narrower
+ * ones these let each block shrink to fit, instead of overflowing and making the page scroll sideways (which also
+ * left it off-centre). Where everything already fits, as on a desktop, they change nothing.
+ */
+article,
+section,
+#credits,
+section p,
+figure img {
+  max-width: 100%;
+}
+
+section,
+#intro img {
+  box-sizing: border-box;
+}
+
+figure {
+  max-width: calc(100% - 80px);
+}
+
 @media only screen and (max-width: 685px) {
   article {
     flex-direction: column;
