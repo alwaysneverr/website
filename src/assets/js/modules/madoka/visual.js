@@ -19,6 +19,8 @@ const END_TRAVEL = 18176;
 const FOV = 75;
 // Narrower screens widen the view until they can see this much to each side of centre.
 const MIN_HALF_WIDTH = Math.tan(THREE.MathUtils.degToRad(30));
+// Height of the poster and the character cards; each card's width follows its picture
+const CARD_HEIGHT = 3;
 const POSTER_DISTANCE = 3;
 const POSTER_X = 2;
 const POSTER_PORTRAIT_Y = -1.1;
@@ -79,7 +81,14 @@ if (WebGL.isWebGL2Available()) {
 
   // Background
 
-  const spaceTexture = new THREE.TextureLoader().load('/assets/images/madoka/space.png', coverBackground);
+  // A picture's colours are sRGB; without saying so, three.js treats them as linear and they come out pale
+  function colourTexture(path, onLoad) {
+    const texture = new THREE.TextureLoader().load(path, onLoad);
+    texture.colorSpace = THREE.SRGBColorSpace;
+    return texture;
+  }
+
+  const spaceTexture = colourTexture('/assets/images/madoka/space.png', coverBackground);
   scene.background = spaceTexture;
 
   // Crops the background to fill the screen, the way CSS background-size: cover does, rather than stretching it
@@ -96,24 +105,24 @@ if (WebGL.isWebGL2Available()) {
 
   // Avatar
 
-  // const posterTexture = new THREE.TextureLoader().load('/images/Puella Magi Madoka Magica.jpg');
-  const posterTexture = new THREE.TextureLoader().load('/assets/images/madoka/Puella Magi Madoka Magica.jpg');
-  const poster = new THREE.Mesh(new THREE.BoxGeometry(2, 3, 0.1), new THREE.MeshBasicMaterial({ map: posterTexture }));
+  // A card is CARD_HEIGHT tall and as wide as its picture's own proportions, so the picture isn't stretched.
+  // It's 2 wide until the picture loads; its width is its x scale.
+  function card(path) {
+    const material = new THREE.MeshBasicMaterial();
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(1, CARD_HEIGHT, 0.1), material);
+    mesh.scale.x = 2;
+    material.map = colourTexture(path, (texture) => {
+      mesh.scale.x = (CARD_HEIGHT * texture.image.width) / texture.image.height;
+    });
+    return mesh;
+  }
 
-  const mamiTexture = new THREE.TextureLoader().load('/assets/images/madoka/Mami_Tomoe.jpg');
-  const mami = new THREE.Mesh(new THREE.BoxGeometry(2, 3, 0.1), new THREE.MeshBasicMaterial({ map: mamiTexture }));
-
-  const sakuraTexture = new THREE.TextureLoader().load('/assets/images/madoka/Kyoko_Sakura.jpg');
-  const sakura = new THREE.Mesh(new THREE.BoxGeometry(2, 3, 0.1), new THREE.MeshBasicMaterial({ map: sakuraTexture }));
-
-  const sayakaTexture = new THREE.TextureLoader().load('/assets/images/madoka/Sayaka_Miki.jpg');
-  const sayaka = new THREE.Mesh(new THREE.BoxGeometry(2, 3, 0.1), new THREE.MeshBasicMaterial({ map: sayakaTexture }));
-
-  const homuraTexture = new THREE.TextureLoader().load('/assets/images/madoka/Homura_Akemi.jpg');
-  const homura = new THREE.Mesh(new THREE.BoxGeometry(2, 3, 0.1), new THREE.MeshBasicMaterial({ map: homuraTexture }));
-
-  const madokaTexture = new THREE.TextureLoader().load('/assets/images/madoka/Madoka_Kaname.jpg');
-  const madoka = new THREE.Mesh(new THREE.BoxGeometry(2, 3, 0.1), new THREE.MeshBasicMaterial({ map: madokaTexture }));
+  const poster = card('/assets/images/madoka/Puella Magi Madoka Magica.jpg');
+  const mami = card('/assets/images/madoka/Mami_Tomoe.jpg');
+  const sakura = card('/assets/images/madoka/Kyoko_Sakura.jpg');
+  const sayaka = card('/assets/images/madoka/Sayaka_Miki.jpg');
+  const homura = card('/assets/images/madoka/Homura_Akemi.jpg');
+  const madoka = card('/assets/images/madoka/Madoka_Kaname.jpg');
 
   scene.add(poster);
   poster.position.z = -POSTER_DISTANCE;
@@ -145,7 +154,8 @@ if (WebGL.isWebGL2Available()) {
 
   // Moon
 
-  const moonTexture = new THREE.TextureLoader().load('/assets/images/madoka/moon.jpg');
+  const moonTexture = colourTexture('/assets/images/madoka/moon.jpg');
+  // A normal map holds directions, not colours, so it stays linear
   const normalTexture = new THREE.TextureLoader().load('/assets/images/madoka/normal.jpg');
 
   const moon = new THREE.Mesh(
@@ -212,20 +222,34 @@ if (WebGL.isWebGL2Available()) {
   // Cards on phones and portrait screens
 
   // There the text fills the width, so a card passing by in the world would be hidden behind it. Instead each card
-  // rides in the empty gap below its passage (the block its stop above is in): centred, sized to the gap, and
-  // turning as it crosses the screen. It hangs off the camera, so it stays put on screen whatever the camera does.
+  // rides in the empty gap right below its character's own quote: centred, sized to the gap, and turning as it
+  // crosses the screen. It hangs off the camera, so it stays put on screen whatever the camera does.
   // Landscape screens wider than a phone keep the cards where they are in the world.
   const NARROW_QUERY = window.matchMedia('(max-width: 640px), (orientation: portrait)');
-  // How much of the gap's height a card fills, and the limits on its height in pixels
+  // Words from each character's quote, in the order of the cards below; a card follows the quote that contains them
+  const CARD_QUOTES = [
+    "I just pretend to be cool",   // Mami
+    "A magical girl's wish",       // Kyoko
+    "I can block out the pain",    // Sayaka
+    "I'll do it over",             // Homura
+    "mistake to have hope",        // Madoka
+  ];
+  // How much of the gap's height a card fills, the limits on its height in pixels, and on its width
   const CARD_GAP_SHARE = 0.8;
   const CARD_MIN_PX = 160;
   const CARD_MAX_SHARE_OF_SCREEN = 0.5;
-  const CARD_HEIGHT = 3;
+  const CARD_MAX_SHARE_OF_WIDTH = 0.85;
   // How far a card turns as it crosses the screen, in radians: around its upright axis, and tipping back
   const CARD_TURN = 0.9;
   const CARD_TIP = 0.15;
 
-  const cards = [mami, sakura, sayaka, homura, madoka]; // in the order of CARD_STOPS
+  const cards = [mami, sakura, sayaka, homura, madoka]; // in the order of CARD_STOPS and CARD_QUOTES
+  const quoteBlocks = document.querySelectorAll('main > blockquote');
+  const cardQuotes = CARD_QUOTES.map((words) => {
+    const quote = [...quoteBlocks].find((q) => q.textContent.includes(words));
+    if (!quote) console.warn(`The Price of Magic: no quote contains "${words}", so its card is hidden on narrow screens`);
+    return quote;
+  });
   const cardHomes = cards.map((card) => ({ position: card.position.clone(), quaternion: card.quaternion.clone() }));
   let narrowCards = false;
   scene.add(camera);
@@ -253,16 +277,19 @@ if (WebGL.isWebGL2Available()) {
     const screenHeight = canvas.clientHeight;
     const halfHeight = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
 
-    CARD_STOPS.forEach(([index], k) => {
-      const card = cards[k];
-      const above = textBlocks[index];
-      const below = textBlocks[index + 1];
-      if (!above || !below) { card.visible = false; return; }
+    cards.forEach((card, k) => {
+      const above = cardQuotes[k];
+      const below = above && above.nextElementSibling;
+      if (!below) { card.visible = false; return; }
 
       const gapTop = above.getBoundingClientRect().bottom;
       const gapBottom = below.getBoundingClientRect().top;
       const centre = (gapTop + gapBottom) / 2;
-      const cardPx = THREE.MathUtils.clamp((gapBottom - gapTop) * CARD_GAP_SHARE, CARD_MIN_PX, screenHeight * CARD_MAX_SHARE_OF_SCREEN);
+      const proportions = card.scale.x / CARD_HEIGHT;
+      const cardPx = Math.min(
+        THREE.MathUtils.clamp((gapBottom - gapTop) * CARD_GAP_SHARE, CARD_MIN_PX, screenHeight * CARD_MAX_SHARE_OF_SCREEN),
+        (canvas.clientWidth * CARD_MAX_SHARE_OF_WIDTH) / proportions,
+      );
 
       card.visible = centre > -cardPx && centre < screenHeight + cardPx;
       if (!card.visible) return;
