@@ -209,6 +209,76 @@ if (WebGL.isWebGL2Available()) {
 
   document.body.onscroll = moveCamera;
 
+  // Cards on phones and portrait screens
+
+  // There the text fills the width, so a card passing by in the world would be hidden behind it. Instead each card
+  // rides in the empty gap below its passage (the block its stop above is in): centred, sized to the gap, and
+  // turning as it crosses the screen. It hangs off the camera, so it stays put on screen whatever the camera does.
+  // Landscape screens wider than a phone keep the cards where they are in the world.
+  const NARROW_QUERY = window.matchMedia('(max-width: 640px), (orientation: portrait)');
+  // How much of the gap's height a card fills, and the limits on its height in pixels
+  const CARD_GAP_SHARE = 0.8;
+  const CARD_MIN_PX = 160;
+  const CARD_MAX_SHARE_OF_SCREEN = 0.5;
+  const CARD_HEIGHT = 3;
+  // How far a card turns as it crosses the screen, in radians: around its upright axis, and tipping back
+  const CARD_TURN = 0.9;
+  const CARD_TIP = 0.15;
+
+  const cards = [mami, sakura, sayaka, homura, madoka]; // in the order of CARD_STOPS
+  const cardHomes = cards.map((card) => ({ position: card.position.clone(), quaternion: card.quaternion.clone() }));
+  let narrowCards = false;
+  scene.add(camera);
+
+  function setNarrowCards(on) {
+    if (on === narrowCards) return;
+    narrowCards = on;
+    cards.forEach((card, k) => {
+      if (on) {
+        camera.add(card);
+      } else {
+        scene.add(card);
+        card.position.copy(cardHomes[k].position);
+        card.quaternion.copy(cardHomes[k].quaternion);
+        card.visible = true;
+      }
+      // Drawn over the moon and torus, which could otherwise pass in front of a card held close to the camera
+      card.material.depthTest = !on;
+      card.renderOrder = on ? 10 : 0;
+    });
+  }
+
+  function placeNarrowCards() {
+    if (!narrowCards) return;
+    const screenHeight = canvas.clientHeight;
+    const halfHeight = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+
+    CARD_STOPS.forEach(([index], k) => {
+      const card = cards[k];
+      const above = textBlocks[index];
+      const below = textBlocks[index + 1];
+      if (!above || !below) { card.visible = false; return; }
+
+      const gapTop = above.getBoundingClientRect().bottom;
+      const gapBottom = below.getBoundingClientRect().top;
+      const centre = (gapTop + gapBottom) / 2;
+      const cardPx = THREE.MathUtils.clamp((gapBottom - gapTop) * CARD_GAP_SHARE, CARD_MIN_PX, screenHeight * CARD_MAX_SHARE_OF_SCREEN);
+
+      card.visible = centre > -cardPx && centre < screenHeight + cardPx;
+      if (!card.visible) return;
+
+      // Far enough away to be cardPx tall, and level with the gap's centre on screen
+      const distance = (CARD_HEIGHT * screenHeight) / (2 * halfHeight * cardPx);
+      const screenY = 1 - (2 * centre) / screenHeight;
+      card.position.set(0, screenY * distance * halfHeight, -distance);
+
+      // 1 as the gap enters at the bottom, 0 as it leaves at the top; cards turn alternate ways
+      const crossing = THREE.MathUtils.clamp(centre / screenHeight, 0, 1) - 0.5;
+      const side = k % 2 ? 1 : -1;
+      card.rotation.set(CARD_TIP * crossing, CARD_TURN * crossing * side, 0.05 * side);
+    });
+  }
+
   // Animation Loop
 
   function animate() {
@@ -222,6 +292,7 @@ if (WebGL.isWebGL2Available()) {
 
     // controls.update();
 
+    placeNarrowCards();
     renderer.render(scene, camera);
   }
 
@@ -243,6 +314,7 @@ if (WebGL.isWebGL2Available()) {
     // On a portrait screen the title spans the width, so the poster goes below it
     poster.position.y = aspect < 1 ? POSTER_PORTRAIT_Y : 0;
 
+    setNarrowCards(NARROW_QUERY.matches);
     coverBackground();
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
     moveCamera();
