@@ -23,6 +23,11 @@
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
+
+    /* Jump links go straight to their section instead of gliding (persona-general.css sets smooth scrolling) */
+    html {
+        scroll-behavior: auto !important;
+    }
 }
 
 /* Focus styles for keyboard navigation */

@@ -255,6 +255,17 @@
       transform: none !important;
       background: transparent !important;
     }
+
+    // The box-shadow above also removes the site's focus ring, so keyboard focus gets an outline instead:
+    // the header's cyan on dark, the navy the active link uses on light (cyan is too faint on a light background).
+    &:focus-visible {
+      outline: 2px solid var(--nav-color-accent, #00f2fe) !important;
+      outline-offset: 2px !important;
+
+      [data-theme="light"] & {
+        outline-color: #0369a1 !important;
+      }
+    }
   }
 
   .custom-menu__text {
