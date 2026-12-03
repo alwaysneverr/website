@@ -438,9 +438,14 @@
     transform: translateY(0) !important;
   }
 
+  // Cyan on dark, navy on light, like the menu links (cyan is too faint on a light background)
   &:focus-visible {
     outline: 2px solid var(--nav-color-accent, #00f2fe) !important;
     outline-offset: 2px !important;
+
+    [data-theme="light"] & {
+      outline-color: #0369a1 !important;
+    }
   }
 }
 
