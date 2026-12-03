@@ -95,6 +95,16 @@ eleventyNavigation:
         {% endif %}
       </a>
 
+      {# The Ave Mujica tile takes this spot once that page is published (drafts only exist on the dev server).
+         Until then the terminal card stays. #}
+      {% if collections.all | hasPage("/ave-mujica/") %}
+      <a href="/ave-mujica/" class="cta-tile">
+        <div class="cta-content">
+          <strong>Ave Mujica</strong>
+          <div class="cta-note">The music, the anime, the members</div>
+        </div>
+      </a>
+      {% else %}
       <!-- CORE HARDWARE TERMINAL MONITOR STATUS DISPLAY PANEL -->
       <div class="terminal-status-card">
         <span class="terminal-header">System Terminal Core</span>
@@ -115,6 +125,7 @@ eleventyNavigation:
           </li>
         </ul>
       </div>
+      {% endif %}
 
     </div>
 

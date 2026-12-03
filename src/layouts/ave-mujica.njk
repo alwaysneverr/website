@@ -1,0 +1,26 @@
+---
+layout: empty
+---
+{# Ave Mujica: a page of its own, outside the site's header, menu and styles (like the Persona and Madoka reviews).
+   The text is Markdown in src/ave-mujica.md; the look is in /assets/css/pages/ave-mujica.css. #}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% include "meta.njk" %}
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/assets/css/pages/ave-mujica.css">
+    <link rel="stylesheet" href="/assets/css/pages/accessibility.css">
+</head>
+<body>
+    <nav class="am-nav">
+        <a href="/">Back</a>
+    </nav>
+    <main id="main" class="am-main">
+        <header class="am-header">
+            <h1>{{ title }}</h1>
+            {% if subtitle %}<p>{{ subtitle }}</p>{% endif %}
+        </header>
+
+{{ content | safe }}
+    </main>
+</body>

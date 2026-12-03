@@ -1,0 +1,92 @@
+/*
+ * Ave Mujica: a bare starting look, dark with one accent. Change anything here; nothing else on the site uses it.
+ */
+:root {
+    --am-bg: #0b0a0d;
+    --am-text: #e9e4ec;
+    --am-muted: #9a90a3;
+    --am-accent: #b8a1d9;
+    --am-rule: rgba(233, 228, 236, 0.12);
+    --am-measure: 42rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--am-bg);
+    color: var(--am-text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+}
+
+a {
+    color: var(--am-accent);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--am-accent);
+    outline-offset: 2px;
+}
+
+.am-nav {
+    max-width: var(--am-measure);
+    margin: 0 auto;
+    padding: 24px 16px 0;
+    font-family: system-ui, sans-serif;
+    font-size: 0.95rem;
+}
+
+.am-main {
+    max-width: var(--am-measure);
+    margin: 0 auto;
+    padding: 48px 16px 96px;
+}
+
+.am-header {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.am-header h1 {
+    margin: 0;
+    font-size: clamp(2.25rem, 8vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+}
+
+.am-header p {
+    margin: 8px 0 0;
+    color: var(--am-muted);
+    font-style: italic;
+}
+
+.am-main h2 {
+    margin: 64px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--am-rule);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+}
+
+.am-main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 32px auto;
+}
+
+.am-main blockquote {
+    margin: 32px 0;
+    padding-left: 16px;
+    border-left: 2px solid var(--am-accent);
+    color: var(--am-muted);
+}
+
+/* The "#" link Markdown adds after each heading */
+.am-main .direct-link {
+    display: none;
+}
