@@ -7,9 +7,9 @@
     "> 0.5%"
   ],
   "scripts": {
-    "start": "del-cli _site && npx @11ty/eleventy --serve",
+    "start": "del-cli _site && npx @11ty/eleventy --serve --incremental",
     "watch": "npx @11ty/eleventy --watch",
-    "serve": "del-cli _site && npx @11ty/eleventy --serve",
+    "serve": "del-cli _site && npx @11ty/eleventy --serve --incremental",
     "bench": "DEBUG=Eleventy:Benchmark* npx @11ty/eleventy",
     "build": "del-cli _site && npx @11ty/eleventy",
     "clean": "del-cli _site",

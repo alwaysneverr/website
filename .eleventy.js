@@ -7,6 +7,7 @@ import EleventyVitePlugin from '@11ty/eleventy-plugin-vite'
 
 import rollupPluginCritical from 'rollup-plugin-critical'
 import path from 'node:path'
+import fs from 'node:fs'
 
 
 import filters from './utils/filters.js'
@@ -20,10 +21,47 @@ import { checkData } from './utils/check-data.js'
 const isServing = process.env.ELEVENTY_RUN_MODE === 'serve'
 const srcAssets = path.resolve('src/assets').replace(/\\/g, '/')
 
+// Eleventy 3.1 on Windows: a file added while the dev server runs (a new post) didn't become a page until a restart.
+// The watcher reports it as src\posts\new.md, and Eleventy's list of files only matches forward slashes
+// (FileSystemSearch._modify, unchanged in 3.1.8). This turns the slashes round first. Dev server on Windows only.
+if (isServing && process.platform === 'win32') {
+	try {
+		const { default: FileSystemSearch } = await import(new URL('./FileSystemSearch.js', import.meta.resolve('@11ty/eleventy')))
+		const modify = FileSystemSearch.prototype._modify
+		if (typeof modify !== 'function') throw new Error('FileSystemSearch._modify is gone')
+		// The config reloads when it changes; wrap only once
+		if (!modify.slashFix) {
+			FileSystemSearch.prototype._modify = function (filePath, operation) {
+				return modify.call(this, String(filePath).replace(/\\/g, '/'), operation)
+			}
+			FileSystemSearch.prototype._modify.slashFix = true
+		}
+	} catch (error) {
+		console.warn(`[dev server] New files will need a restart to show up (the Windows fix didn't apply: ${error.message})`)
+	}
+}
+
 export default function (eleventyConfig) {
 	// The MYPROJECT book data is checked before every build and dev-server rebuild; a problem stops the build
 	// with a list of what's wrong (utils/check-data.js, or run it alone with `npm run check`)
 	eleventyConfig.on('eleventy.before', () => checkData());
+
+	// The dev server rebuilds only what a change affects (--incremental), and a new picture is only copied. So when a
+	// MYPROJECT picture is added or replaced, touch that book's page data: Eleventy then rebuilds the book's pages too.
+	if (isServing) {
+		const BOOK_DATA = {
+			book1: 'src/fiction/myproject/book1-characters.11tydata.js',
+			book2: 'src/fiction/myproject/book2-weapons.11tydata.js',
+		};
+		eleventyConfig.on('eleventy.beforeWatch', (changedFiles) => {
+			for (const [book, dataFile] of Object.entries(BOOK_DATA)) {
+				if (changedFiles.some((file) => file.replace(/\\/g, '/').includes(`public/assets/images/myproject/${book}/`))) {
+					const now = new Date();
+					fs.utimesSync(dataFile, now, now);
+				}
+			}
+		});
+	}
 
 	// Drafts, see also _data/eleventyDataSchema.js
 	eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {

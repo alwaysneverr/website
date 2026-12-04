@@ -1,4 +1,5 @@
 {
     "tags": "reviews",
-    "layout": "review"
+    "layout": "review",
+    "eleventyImport": { "collections": ["reviews"] }
 }

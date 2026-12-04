@@ -62,6 +62,8 @@ layout: base
   </div>
 
   <!-- 3. AUTOMATION: PREVIOUS & NEXT ROUTING ENGINE FOR CHRONOLOGICAL POSTS -->
+  {#- Eleventy can't see that a layout reads a collection, so posts/posts.json declares it (eleventyImport):
+      the dev server then rebuilds a post's neighbours when its title or date changes -#}
   {%- if collections.posts -%}
     {%- set previousPost = collections.posts | getPreviousCollectionItem(page) -%}
     {%- set nextPost = collections.posts | getNextCollectionItem(page) -%}
