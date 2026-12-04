@@ -5,7 +5,6 @@ import EleventyPluginRss from '@11ty/eleventy-plugin-rss'
 import EleventyPluginSyntaxhighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 import EleventyVitePlugin from '@11ty/eleventy-plugin-vite'
 
-import rollupPluginCritical from 'rollup-plugin-critical'
 import path from 'node:path'
 import fs from 'node:fs'
 
@@ -20,6 +19,9 @@ import { checkData } from './utils/check-data.js'
 // and pages sometimes came back without their stylesheet.
 const isServing = process.env.ELEVENTY_RUN_MODE === 'serve'
 const srcAssets = path.resolve('src/assets').replace(/\\/g, '/')
+
+// Builds bundle the CSS and JS with their own step; it's only loaded for them (Vite, PostCSS, Chromium for critical CSS)
+const buildAssets = process.env.ELEVENTY_RUN_MODE === 'build' ? (await import('./utils/build-assets.js')).default : null
 
 // Eleventy 3.1 on Windows: a file added while the dev server runs (a new post) didn't become a page until a restart.
 // The watcher reports it as src\posts\new.md, and Eleventy's list of files only matches forward slashes
@@ -84,67 +86,32 @@ export default function (eleventyConfig) {
 	eleventyConfig.addPlugin(EleventyPluginNavigation)
 	eleventyConfig.addPlugin(EleventyPluginRss)
 	eleventyConfig.addPlugin(EleventyPluginSyntaxhighlight)
-	eleventyConfig.addPlugin(EleventyVitePlugin, {
-		tempFolderName: '.11ty-vite', // Default name of the temp folder
+	// Dev server: Vite serves the CSS and JS straight from src (see isServing above)
+	if (isServing) {
+		eleventyConfig.addPlugin(EleventyVitePlugin, {
+			tempFolderName: '.11ty-vite', // Default name of the temp folder
 
-		// Vite options (equal to vite.config.js inside project root)
-		viteOptions: {
-			publicDir: 'public',
-			clearScreen: false,
-			server: {
-				middlewareMode: true,
-			},
-			appType: 'custom',
-			resolve: {
-				alias: isServing ? { '/assets/css': `${srcAssets}/css`, '/assets/js': `${srcAssets}/js` } : {},
-			},
-			assetsInclude: ['**/*.xml', '**/*.txt'],
-			build: {
-				sourcemap: true,
-				manifest: true,
-				// This puts CSS and JS in subfolders – remove if you want all of it to be in /assets instead
-				rolldownOptions: {
-					output: {
-						assetFileNames: 'assets/css/[name].[hash][extname]',
-						chunkFileNames: 'assets/js/[name].[hash].js',
-						entryFileNames: 'assets/js/[name].[hash].js'
-					},
-					plugins: [rollupPluginCritical({
-							criticalUrl: './_site/',
-							criticalBase: './_site/',
-							criticalPages: [
-								{ uri: 'index.html', template: 'index' },
-								{ uri: 'posts/index.html', template: 'posts/index' },
-								{ uri: '404.html', template: '404' },
-							],
-							criticalConfig: {
-								// Only the sitewide bundle: the plugin otherwise feeds in every page's CSS (Madoka, Tunnel, ...)
-								css: ['./_site/assets/css/main.*.css'],
-								inline: true,
-								dimensions: [
-									{
-									  height: 900,
-									  width: 375,
-									},
-									{
-									  height: 720,
-									  width: 1280,
-									},
-									{
-										height: 1080,
-										width: 1920,
-									}
-								],
-								penthouse: {
-									forceInclude: ['.fonts-loaded-1 body', '.fonts-loaded-2 body'],
-								  }
-							}
-						})
-					]
-				}
+			// Vite options (equal to vite.config.js inside project root)
+			viteOptions: {
+				publicDir: 'public',
+				clearScreen: false,
+				server: {
+					middlewareMode: true,
+				},
+				appType: 'custom',
+				resolve: {
+					alias: { '/assets/css': `${srcAssets}/css`, '/assets/js': `${srcAssets}/js` },
+				},
+				assetsInclude: ['**/*.xml', '**/*.txt'],
 			}
-		}
-	})
+		})
+	}
+
+	// Builds: Vite bundles only the stylesheets and scripts, and the pages are pointed at them (utils/build-assets.js).
+	// The plugin used to put every page through Vite as well, which took about half the build.
+	if (buildAssets) {
+		eleventyConfig.addPlugin(buildAssets)
+	}
 
 	// Collection
 
@@ -238,14 +205,14 @@ export default function (eleventyConfig) {
 	eleventyConfig.addLayoutAlias('play', 'play.njk')
 	eleventyConfig.addLayoutAlias('fiction', 'fiction.njk')
 
-	// Copy/pass-through files. Builds still need these in _site for Vite to bundle; the dev server reads src (see isServing).
-	if (!isServing) {
-		eleventyConfig.addPassthroughCopy('src/assets/css')
-		eleventyConfig.addPassthroughCopy('src/assets/js')
-	} else {
-		// Not copied while serving, so watch them to still reload the page when they change
+	// The dev server's Vite reads the CSS and JS from src, so changes to them are watched rather than copied.
+	// (`npm run watch`, without Vite, still copies them as they are.)
+	if (isServing) {
 		eleventyConfig.addWatchTarget('src/assets/css/')
 		eleventyConfig.addWatchTarget('src/assets/js/')
+	} else if (process.env.ELEVENTY_RUN_MODE === 'watch') {
+		eleventyConfig.addPassthroughCopy('src/assets/css')
+		eleventyConfig.addPassthroughCopy('src/assets/js')
 	}
 
 	return {
