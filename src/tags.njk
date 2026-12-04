@@ -3,6 +3,8 @@ pagination:
   data: collections.paginatedTagsCollection
   size: 1
   alias: chunk
+  # Every page (not just the first) goes into collections.all, so the sitemap lists them all
+  addAllPagesToCollections: true
 layout: base
 eleventyComputed:
   title: "Entries Tagged “{{ chunk.tagName | safe }}”"
