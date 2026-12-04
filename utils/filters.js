@@ -26,6 +26,18 @@ export default {
         )
     },
 
+    // The date a page last changed, for the sitemap, or null for a page without a date of its own (front matter `date:`
+    // or a dated file name like 2025-05-11-the-tunnel.njk). Eleventy gives undated pages their file's creation time,
+    // which on a fresh checkout (Netlify) is the day of the build. A tag page changes when a post is added to it, so
+    // it's dated by its newest dated post.
+    sitemapDate: function (item) {
+        const hasOwnDate = (entry) =>
+            entry.data?.date !== undefined || /^\d{4}-\d{2}-\d{2}/.test(String(entry.inputPath).split(/[\\/]/).pop());
+        const entries = item.data?.chunk?.posts ?? [item];
+        const dates = entries.filter(hasOwnDate).map((entry) => entry.date.getTime());
+        return dates.length ? new Date(Math.max(...dates)) : null;
+    },
+
     dateToISO: function (date) {
         return DateTime.fromJSDate(date, { zone: 'utc' }).toISO({
             includeOffset: false,

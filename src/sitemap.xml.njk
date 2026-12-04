@@ -6,11 +6,13 @@ eleventyExcludeFromCollections: true
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- for item in collections.all -%}
     {%- if not item.data.excludeFromSitemap and item.url -%}
-    {#- A tag page changes when a post is added to it, so it's dated by its newest post (posts are newest first) -#}
-    {%- set lastmod = item.data.chunk.posts[0].date if item.data.chunk and item.data.chunk.posts else item.date -%}
+    {#- Undated pages get no lastmod rather than the day of the build (see the sitemapDate filter) -#}
+    {%- set lastmod = item | sitemapDate -%}
     <url>
         <loc>{{ item.url | url | absoluteUrl(meta.url) }}</loc>
+        {%- if lastmod %}
         <lastmod>{{ lastmod | dateToFormat('yyyy-MM-dd') }}</lastmod>
+        {%- endif %}
     </url>
     {%- endif -%}
 {%- endfor -%}
