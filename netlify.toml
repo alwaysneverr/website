@@ -43,6 +43,11 @@
   status = 301
 
 [[redirects]]
+  from = "/fiction/myproject/book2/3-twins-katana/"
+  to = "/fiction/myproject/book2/6-twins-katana/"
+  status = 301
+
+[[redirects]]
   from = "/fiction/myproject/book1/4/"
   to = "/fiction/myproject/book1/baby-4/"
   status = 301

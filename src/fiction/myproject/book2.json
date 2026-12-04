@@ -101,6 +101,10 @@
       "availability": "Very Very Rare",
       "skills": [
        "Lightning Parry"
+      ],
+      "notebook": [
+       "How many left: 100 (10 in some people's hands).",
+       "You don't \"parry\" this weapon."
       ]
      },
      {
@@ -115,6 +119,10 @@
       "availability": "Artifact Rare",
       "skills": [
        "Beam of Light"
+      ],
+      "notebook": [
+       "Actually, all that matters is the magazines, because there are only a few left in the world.",
+       "Magazines left: 50."
       ]
      },
      {
@@ -126,7 +134,11 @@
       ],
       "danger": "C",
       "availability": "Artifact Rare",
-      "skills": []
+      "skills": [],
+      "notebook": [
+       "Weighs around 3–4 kg.",
+       "How many left: 1."
+      ]
      },
      {
       "id": "dumb-droid",
@@ -137,7 +149,11 @@
       ],
       "danger": "A",
       "availability": "Uncommon",
-      "skills": []
+      "skills": [],
+      "notebook": [
+       "How many left: countless, but not many.",
+       "Danger level in the notebook: S (Safe)."
+      ]
      },
      {
       "id": "excalibur",
@@ -841,8 +857,8 @@
       "skills": []
      },
      {
-      "id": "3-twins-katana",
-      "name": "3 Twins Katana",
+      "id": "6-twins-katana",
+      "name": "6 Twins Katana",
       "info": [
        "Owned by Rick Grimes, No. 42 of the 100 Good Swordsmen",
        "Six katanas, in three pairs",

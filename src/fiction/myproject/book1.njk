@@ -92,6 +92,7 @@ font: "allerta-stencil"
       {% for g in s.groups %}
         <h3 class="cbook-group" id="{{ g.id }}">{{ g.title | magika | safe }}</h3>
         {% for p in g.intro %}<p class="cbook-chapter__intro">{{ p }}</p>{% endfor %}
+        {{ cb.notebook(g.notebook, "notebook-" + g.id) }}
         {{ names(g.entries) }}
       {% endfor %}
     </section>

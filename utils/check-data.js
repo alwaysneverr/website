@@ -58,10 +58,11 @@ const entry = z.strictObject({
   edit: edit.optional(),
   rank: z.number().int().positive().optional(), // a swordsman's rank (100 Good or 7 Great), shown small under the name
   rankOf: text.optional(), // what the rank is in, for a swordsman listed outside the swordsmen's sections
+  notebook: lines.optional(), // lines from the original hand-drawn notebook (_local/myproject/notebook.json)
   bare: z.literal(true).optional(),
 });
 
-const group = z.strictObject({ id, title: text, intro: lines, entries: z.array(entry) });
+const group = z.strictObject({ id, title: text, intro: lines, notebook: lines.optional(), entries: z.array(entry) });
 
 const book1Schema = z.strictObject({
   book1: z.strictObject({
@@ -103,7 +104,7 @@ const book2Schema = z.strictObject({
       byLetter: z.literal(true).optional(), // listed A to Z: the page shows a letter index
       entries: z.array(z.union([
         // danger and availability are empty when the book doesn't give them yet
-        z.strictObject({ id, name: text, info: lines, danger: z.string(), availability: z.string(), skills: lines }),
+        z.strictObject({ id, name: text, info: lines, danger: z.string(), availability: z.string(), skills: lines, notebook: lines.optional() }),
         // a weapon already in the book, listed again here: links to its page, which shows these lines
         z.strictObject({ see: id, info: lines }),
       ])),

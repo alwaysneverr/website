@@ -927,10 +927,15 @@ html[data-theme="light"] .cbook--weapons {
   background: var(--cb-paper);
   border: 1px solid var(--cb-rule);
 
+  // The pictures are drawings scanned from the notebook, ink on a transparent background: show the whole drawing
+  // on notebook paper in both themes, so the ink stays dark
+  &:has(img) { background: #fbf8ef; }
+
   img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    padding: 6px;
   }
 }
 
@@ -978,6 +983,30 @@ html[data-theme="light"] .cbook--weapons {
 
 // Book 2: a weapon listed again in another section (e.g. "World Shredder" among the 7 Great Swords), with that
 // section's lines about it
+// Lines from the original hand-drawn notebook: set apart like a note clipped to the page
+.cbook-notebook {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--cb-accent-soft);
+  border-radius: 0 6px 6px 0;
+  background: repeating-linear-gradient(transparent 0 1.6rem, var(--cb-grid) 1.6rem calc(1.6rem + 1px));
+}
+
+.cbook-notebook__title {
+  margin: 0 0 0.5rem;
+  font-family: 'Allerta Stencil', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cb-muted);
+}
+
+// Notebook lines under a group heading on the book's index
+.cbook-group + .cbook-notebook,
+.cbook-chapter__intro + .cbook-notebook {
+  margin: 0.5rem 0 1rem;
+}
+
 .cbook-also {
   margin-top: 1.25rem;
   padding-top: 1rem;

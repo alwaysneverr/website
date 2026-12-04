@@ -2158,7 +2158,10 @@
        ],
        "usesHidden": []
       },
-      "rank": 1
+      "rank": 1,
+      "notebook": [
+       "A high school student who accidentally found \"The Infinity\", one of the legendary swords, in his backyard."
+      ]
      },
      {
       "id": "oneil-o-scherjarsky",
@@ -3113,7 +3116,13 @@
        ],
        "usesHidden": []
       },
-      "rank": 31
+      "rank": 31,
+      "notebook": [
+       "He can live for hundreds of years, and he must find Nei, the last woman of the giant tribe.",
+       "Son of Alvin and Betty.",
+       "Was fighting \"Chain Reaper\" when Rain attacked.",
+       "Weapon: possibly a large sword, or a spiked baseball bat."
+      ]
      }
     ],
     "groups": []
@@ -3454,7 +3463,12 @@
        }
       ],
       "hidden": [],
-      "children": []
+      "children": [],
+      "notebook": [
+       "Possibly the largest woman hero in this book.",
+       "She died ten months after she became pregnant, while giving birth to Zach.",
+       "She's actually a hunter."
+      ]
      },
      {
       "id": "giants-ancestor",
@@ -3786,7 +3800,12 @@
       ],
       "hidden": [],
       "children": [],
-      "rank": 7
+      "rank": 7,
+      "notebook": [
+       "He lives in a trailer car, and always moves on after staying in a place for one or two days.",
+       "He also has a lover named Rika. She goes with Zone in the trailer car.",
+       "His Gun Katana folds (\"Refolding Gun Katana\")."
+      ]
      },
      {
       "id": "ray-boink",
@@ -3948,7 +3967,10 @@
       ],
       "hidden": [],
       "children": [],
-      "rank": 3
+      "rank": 3,
+      "notebook": [
+       "He actually has no swords at all, but all parts of his body are blades, so he calls himself \"The Mutilator\"."
+      ]
      }
     ],
     "groups": []
@@ -4022,7 +4044,7 @@
         "name": "Rick Grimes",
         "info": [
          "One of the 100 Good Swordsmen, no. 42",
-         "Owner of the \"3 Twins Katana\", and also wield two big shields.",
+         "Owner of the \"6 Twins Katana\", and also wield two big shields.",
          "Was exposed to a radiation, with a side effect of extra 6 hands sprouting from his side. A survivor of the attack, with his shields and also with conjuction with Crescent's block, he managed to block Rain's attack and save 2 other swordsmen, Larry Chain and Darth Sticker."
         ],
         "quote": [],
@@ -4072,7 +4094,7 @@
         "hidden": [],
         "children": [],
         "rank": 42,
-        "rankOf": "100 Good Swordsmen Member (3 Twins Katana)"
+        "rankOf": "100 Good Swordsmen Member (6 Twins Katana)"
        }
       ]
      }
@@ -5171,7 +5193,14 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "One of the survivors in the Flamingo District.",
+         "A former special operative. His last job was as a scientist in the top secret facility that caused the zombie outbreak.",
+         "Excellent at using a shotgun.",
+         "A graduate of Harvard.",
+         "Drawn with his backup dual pistols, silenced."
+        ]
        },
        {
         "id": "mary",
@@ -5212,7 +5241,12 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "She was a college student in Germany, but she was tranquilized by a mysterious person and was asleep for 4 years.",
+         "She studied medicine, so she's good at taking care of the sick.",
+         "Drawn holding her first aid emergency pocket."
+        ]
        },
        {
         "id": "jack",
@@ -5253,7 +5287,14 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "Former gunnery sergeant.",
+         "The best shooter in Quantico in 1993, until he was beaten by someone in 1995. He quit in 1996.",
+         "He married a woman named Kitty in 1990.",
+         "He was also tranquilized by a mysterious person.",
+         "Drawn with his favourite sniper rifle, the M13 Spec Ops (anti-zombie version)."
+        ]
        },
        {
         "id": "greg",
@@ -5294,7 +5335,14 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "A powerful handyman. Really, he's powerful.",
+         "He's good at defense, and also at offense.",
+         "He's also the one who repairs the safe house.",
+         "He has a history with Mary.",
+         "Drawn holding his powerful hammer and his metal box."
+        ]
        },
        {
         "id": "dr-kingston",
@@ -5335,7 +5383,13 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "He was the director of the top secret facility where Don R worked. It's also the facility that… you know it already.",
+         "He created the anti-zombie serum that can turn a zombie back into a human. He also invented the anti-zombie gun.",
+         "He personally recruited Don R and paired him with his intern, Molly.",
+         "Drawn with his chemical anti-zombie acid and his special anti-zombie gun."
+        ]
        },
        {
         "id": "bob",
@@ -5376,7 +5430,11 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "One of the Trio-Hell.",
+         "Drawn with his minigun in dual mode, and a box of anti-zombie ammo."
+        ]
        },
        {
         "id": "fedora",
@@ -5417,7 +5475,11 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "One of the Trio-Hell.",
+         "Drawn with grenades."
+        ]
        },
        {
         "id": "frank",
@@ -5460,7 +5522,11 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "One of the Trio-Hell.",
+         "Drawn with his dual Uzis. They don't use anti-zombie acid."
+        ]
        },
        {
         "id": "nick",
@@ -5501,7 +5567,11 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "A navigator who was captured by the Bandits. The gangs want him so they can get to the Mayor's Hideout.",
+         "An old friend of Don R from Harvard."
+        ]
        },
        {
         "id": "zombies",
@@ -5532,8 +5602,17 @@
          }
         ],
         "hidden": [],
-        "children": []
+        "children": [],
+        "notebook": [
+         "The result of the \"R-virus\", which contaminated human blood and created mindless zombies.",
+         "Trivia: the one who caused this outbreak is a bioterrorist."
+        ]
        }
+      ],
+      "notebook": [
+       "Set in Washington DC State, in the North and South Flamingo Districts.",
+       "Trivia: the original setting was a remote island off the coast of America.",
+       "Trio-Hell (Bob, Fedora and Frank): trusted on the front line of war."
       ]
      },
      {

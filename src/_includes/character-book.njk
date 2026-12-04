@@ -43,6 +43,17 @@
   {%- endfor -%}
 {% endmacro %}
 
+{# Lines from the original hand-drawn notebook that the typed book doesn't have (_local/myproject/notebook.json).
+   Marked as the notebook's so they read as an older draft, not part of the book. #}
+{% macro notebook(lines, headingId="notebook-title") %}
+  {%- if lines and lines.length -%}
+  <section class="cbook-notebook" aria-labelledby="{{ headingId }}">
+    <h2 class="cbook-notebook__title" id="{{ headingId }}">From the notebook</h2>
+    <div class="cbook-card__info">{% for t in lines %}<p>{{ t | magika | safe }}</p>{% endfor %}</div>
+  </section>
+  {%- endif -%}
+{% endmacro %}
+
 {# The document's own entry: info, quote, members, skills, hidden passives #}
 {% macro documentBody(e) %}
   {%- if e.info.length %}<div class="cbook-card__info">{{ infoLines(e.info) }}</div>{% endif -%}
