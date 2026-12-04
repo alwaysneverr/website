@@ -781,6 +781,26 @@ html[data-theme="light"] .cbook--weapons {
   color: var(--cb-muted);
 }
 
+// The Magika elders' lines, in Ancient Script like the notebook, each with its translation under it
+.cbook-script-lines p + p { margin-top: 1rem; }
+
+.cbook-script-lines .ancient-script {
+  display: block;
+  font-size: 1.25em;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--cb-accent);
+  overflow-wrap: anywhere;
+}
+
+.cbook-script-lines__meaning {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--cb-muted);
+}
+
 // Ancient names in the list and the pager
 .cbook-ancient { letter-spacing: 0.04em; }
 .cbook-pager a .cbook-ancient { font-size: inherit; font-weight: inherit; text-transform: none; color: inherit; }

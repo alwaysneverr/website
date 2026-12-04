@@ -13,6 +13,10 @@ const { book1 } = JSON.parse(fs.readFileSync(new URL('./book1.json', import.meta
 const isAncient = (id) => id.startsWith('ancient-');
 const scriptName = (name) => name.replace(/[()]/g, '').trim();
 
+// The Magika clan's elders: the notebook (p.55) writes their lines in the cipher too, so their pages do the same,
+// each line with its translation under it.
+const SCRIPT_LINES = ['ancient-sigma', 'ancient-xi', 'ancient-alpha'];
+
 // Subgroups (subgroups.js): the subgroup gets no page; each member gets a placeholder page (just the name, until it's
 // written) with the subgroup in its breadcrumb. The members' names come from the book.
 
@@ -43,6 +47,7 @@ book1.sections.forEach((section, i) => {
         ...entry, chapter, group, shownName,
         image: findImage('book1', entry.id),
         script: isAncient(entry.id) ? scriptName(shownName) : null,
+        scriptLines: SCRIPT_LINES.includes(entry.id),
       });
     }
   }

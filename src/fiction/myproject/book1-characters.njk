@@ -57,7 +57,12 @@ eleventyComputed:
       <div class="cbook-card__bio">{% for p in ed.bio %}<p>{{ p }}</p>{% endfor %}</div>
       {% set skills = ed.skills or e.skills %}
     {% else %}
-      {% if e.info.length %}<div class="cbook-card__info">{{ cb.infoLines(e.info) }}</div>{% endif %}
+      {% if e.info.length and c.scriptLines %}
+        {# The Magika elders: each line in Ancient Script, as the notebook writes it, with its translation under it #}
+        <div class="cbook-card__info cbook-script-lines">
+          {% for t in e.info %}<p><span class="ancient-script" aria-hidden="true">{{ t }}</span><span class="cbook-script-lines__meaning">{{ t }}</span></p>{% endfor %}
+        </div>
+      {% elif e.info.length %}<div class="cbook-card__info">{{ cb.infoLines(e.info) }}</div>{% endif %}
       {% if e.quote.length %}<blockquote class="cbook-card__quote">{% for q in e.quote %}<p>{{ q }}</p>{% endfor %}</blockquote>{% endif %}
       {% if e.attribution %}<p class="cbook-card__attribution">– {{ e.attribution }}</p>{% endif %}
       {% if e.children.length %}<ul class="cbook-card__members">{% for m in e.children %}<li>{{ m | magika | safe }}</li>{% endfor %}</ul>{% endif %}
