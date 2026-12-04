@@ -84,6 +84,23 @@ export default function (eleventyConfig) {
 	
 	// Plugins
 	eleventyConfig.addPlugin(EleventyPluginNavigation)
+	// The menu is the same on every page, but the plugin's eleventyNavigation filter works it out again from all
+	// ~1,500 pages each time it's used, once per page (4-5 s a build). This remembers each result until the next
+	// build. It's a plugin so that it runs after the navigation plugin and can wrap its filter.
+	eleventyConfig.addPlugin(function (config) {
+		const findEntries = config.getFilter('eleventyNavigation')
+		let cache = new WeakMap()
+		config.on('eleventy.before', () => {
+			cache = new WeakMap()
+		})
+		config.addFilter('eleventyNavigation', function (pages, key = '') {
+			if (!Array.isArray(pages)) return findEntries(pages, key)
+			if (!cache.has(pages)) cache.set(pages, new Map())
+			const results = cache.get(pages)
+			if (!results.has(key)) results.set(key, findEntries(pages, key))
+			return results.get(key)
+		})
+	})
 	eleventyConfig.addPlugin(EleventyPluginRss)
 	eleventyConfig.addPlugin(EleventyPluginSyntaxhighlight)
 	// Dev server: Vite serves the CSS and JS straight from src (see isServing above)
