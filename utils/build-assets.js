@@ -36,7 +36,7 @@ export default function buildAssets(eleventyConfig) {
 	eleventyConfig.on('eleventy.after', async ({ results }) => {
 		// feed.xml, robots.txt and the like are written to _site/public/ along with the copy of public/, because the
 		// dev server's Vite serves that folder as the site root. The published site has them at the root.
-		moveUp(path.join(OUTPUT, 'public'), OUTPUT)
+		await moveUp(path.join(OUTPUT, 'public'), OUTPUT)
 		// The MongoDB export is for local use and was never published
 		fs.rmSync(path.join(OUTPUT, 'export.json'), { force: true })
 
@@ -211,18 +211,35 @@ async function replaceAsync(text, pattern, replacer) {
 }
 
 // Move the contents of `from` into `to`, merging folders that are in both
-function moveUp(from, to) {
+async function moveUp(from, to) {
 	if (!fs.existsSync(from)) return
 	for (const name of fs.readdirSync(from)) {
 		const source = path.join(from, name)
 		const target = path.join(to, name)
 		if (fs.existsSync(target) && fs.statSync(target).isDirectory() && fs.statSync(source).isDirectory()) {
-			moveUp(source, target)
+			await moveUp(source, target)
 		} else {
-			fs.renameSync(source, target)
+			await move(source, target)
 		}
 	}
-	fs.rmdirSync(from)
+	fs.rmSync(from, { recursive: true })
+}
+
+// On Windows a rename can fail for a moment while something (antivirus, the search indexer) has a file that was
+// just written open. Try again for a few seconds, then copy instead.
+async function move(source, target) {
+	for (let attempt = 1; ; attempt++) {
+		try {
+			return fs.renameSync(source, target)
+		} catch (error) {
+			if (!['EPERM', 'EACCES', 'EBUSY'].includes(error.code)) throw error
+			if (attempt === 10) break
+			await new Promise((resolve) => setTimeout(resolve, attempt * 100))
+		}
+	}
+	console.log(`[build-assets] Copying ${source} instead of moving it (it stayed locked)`)
+	fs.cpSync(source, target, { recursive: true })
+	fs.rmSync(source, { recursive: true, force: true, maxRetries: 10 })
 }
 
 // Inline the CSS needed for the first screen; the full stylesheet then loads without holding up the page.
