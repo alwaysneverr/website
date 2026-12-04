@@ -5442,7 +5442,8 @@
         "id": "fedora",
         "name": "Fedora",
         "info": [
-         "The introvert girl, the explosive master"
+         "The introvert girl, the explosive master",
+         "Fedora is Jane's nickname."
         ],
         "quote": [],
         "attribution": null,
@@ -5608,7 +5609,7 @@
         "hidden": [],
         "children": [],
         "notebook": [
-         "The result of the \"R-virus\", which contaminated human blood and created mindless zombies.",
+         "The result of the Z virus, which contaminated human blood and created mindless zombies.",
          "Trivia: the one who caused this outbreak is a bioterrorist."
         ]
        }
