@@ -2,6 +2,7 @@ import { DateTime } from 'luxon'
 import MarkdownIt from 'markdown-it'
 import { isContentTag, tagSlug } from './taxonomy.js'
 import { escapeHtml, wikipediaTitleHtml } from './japanese.js'
+import { lastCommitDate } from './git-dates.js'
 const mdCompiler = new MarkdownIt({
   html: true, // Guarantees your custom {% divider %} HTML fragments pass through un-shredded
   breaks: true,
@@ -26,15 +27,23 @@ export default {
         )
     },
 
-    // The date a page last changed, for the sitemap, or null for a page without a date of its own (front matter `date:`
-    // or a dated file name like 2025-05-11-the-tunnel.njk). Eleventy gives undated pages their file's creation time,
-    // which on a fresh checkout (Netlify) is the day of the build. A tag page changes when a post is added to it, so
-    // it's dated by its newest dated post.
+    // The date a page last changed, for the sitemap, or null if there's none to give.
+    // A page with a date of its own (front matter `date:`, or a dated file name like 2025-05-11-the-tunnel.njk) uses it.
+    // Any other page is dated by the last commit to its template and the template's data file (utils/git-dates.js),
+    // plus any files or folders it lists in `sitemapSources` (MYPROJECT: the book data and the pictures). Eleventy's
+    // own date for such a page is its file's creation time, which on a fresh checkout (Netlify) is the day of the build.
+    // A tag page changes when a post is added to it, so it's dated by its newest post.
     sitemapDate: function (item) {
-        const hasOwnDate = (entry) =>
-            entry.data?.date !== undefined || /^\d{4}-\d{2}-\d{2}/.test(String(entry.inputPath).split(/[\\/]/).pop());
-        const entries = item.data?.chunk?.posts ?? [item];
-        const dates = entries.filter(hasOwnDate).map((entry) => entry.date.getTime());
+        const pageDate = (entry) => {
+            const inputPath = String(entry.inputPath).replace(/\\/g, '/').replace(/^\.\//, '');
+            if (entry.data?.date !== undefined || /^\d{4}-\d{2}-\d{2}/.test(inputPath.split('/').pop())) {
+                return entry.date.getTime();
+            }
+            const base = inputPath.replace(/\.[^./]+$/, '');
+            const sources = [inputPath, `${base}.11tydata.js`, `${base}.11tydata.json`, `${base}.json`, ...(entry.data?.sitemapSources ?? [])];
+            return lastCommitDate(sources)?.getTime();
+        };
+        const dates = (item.data?.chunk?.posts ?? [item]).map(pageDate).filter(Boolean);
         return dates.length ? new Date(Math.max(...dates)) : null;
     },
 

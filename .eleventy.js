@@ -13,6 +13,7 @@ import filters from './utils/filters.js'
 import shortcodes from './utils/shortcodes.js'
 import { isContentTag, tagSlug } from './utils/taxonomy.js'
 import { checkData } from './utils/check-data.js'
+import { resetGitDates } from './utils/git-dates.js'
 
 // The dev server's Vite compiles CSS/JS straight from src instead of from copies in _site.
 // Copying them on every rebuild made Vite recompile main.scss dozens of times mid-reload,
@@ -47,6 +48,8 @@ export default function (eleventyConfig) {
 	// The MYPROJECT book data is checked before every build and dev-server rebuild; a problem stops the build
 	// with a list of what's wrong (utils/check-data.js, or run it alone with `npm run check`)
 	eleventyConfig.on('eleventy.before', () => checkData());
+	// The sitemap's commit dates are read again for each build (utils/git-dates.js)
+	eleventyConfig.on('eleventy.before', () => resetGitDates());
 
 	// The dev server rebuilds only what a change affects (--incremental), and a new picture is only copied. So when a
 	// MYPROJECT picture is added or replaced, touch that book's page data: Eleventy then rebuilds the book's pages too.
