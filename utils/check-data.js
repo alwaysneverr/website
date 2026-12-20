@@ -59,6 +59,7 @@ const entry = z.strictObject({
   rank: z.number().int().positive().optional(), // a swordsman's rank (100 Good or 7 Great), shown small under the name
   rankOf: text.optional(), // what the rank is in, for a swordsman listed outside the swordsmen's sections
   notebook: lines.optional(), // lines from the original hand-drawn notebook (_local/myproject/notebook.json)
+  notebookCanon: lines.optional(), // where the canon changed one of those lines (_local/myproject/build.mjs)
   bare: z.literal(true).optional(),
 });
 

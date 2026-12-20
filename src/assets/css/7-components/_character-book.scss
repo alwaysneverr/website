@@ -1021,6 +1021,15 @@ html[data-theme="light"] .cbook--weapons {
   color: var(--cb-muted);
 }
 
+// Where the canon changed a notebook line
+.cbook-notebook__canon {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--cb-rule);
+  font-style: italic;
+  color: var(--cb-muted);
+}
+
 // Notebook lines under a group heading on the book's index
 .cbook-group + .cbook-notebook,
 .cbook-chapter__intro + .cbook-notebook {

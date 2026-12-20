@@ -5246,6 +5246,9 @@
          "She was a college student in Germany, but she was tranquilized by a mysterious person and was asleep for 4 years.",
          "She studied medicine, so she's good at taking care of the sick.",
          "Drawn holding her emergency first-aid pouch."
+        ],
+        "notebookCanon": [
+         "In the canon, Mary is an outsider from London, Earthworld, not a college student in Germany."
         ]
        },
        {
@@ -5576,6 +5579,9 @@
         "notebook": [
          "A navigator who was captured by the Bandits. The gangs want him so they can get to the Mayor's Hideout.",
          "An old friend of Don R from Harvard."
+        ],
+        "notebookCanon": [
+         "In the canon, the Mayor's Hideout is the Mayor's House."
         ]
        },
        {
@@ -5611,6 +5617,9 @@
         "notebook": [
          "The result of the Z virus, which contaminated human blood and created mindless zombies.",
          "Trivia: the one who caused this outbreak is a bioterrorist."
+        ],
+        "notebookCanon": [
+         "In the canon, the bioterrorist is the cover story; the truth is Project X's lab."
         ]
        }
       ],
@@ -7286,7 +7295,7 @@
         "info": [
          "Female",
          "The Singing Sword (???)",
-         "Probably bladedancer"
+         "Probably Bladedance"
         ],
         "quote": [],
         "attribution": null,
@@ -7392,7 +7401,7 @@
          "Fourth of her siblings to be born",
          "The Quarter",
          "Four scythes that make a circle",
-         "Blade dancer most likely"
+         "Bladedance most likely"
         ],
         "quote": [],
         "attribution": null,

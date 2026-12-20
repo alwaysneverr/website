@@ -97,7 +97,7 @@ eleventyComputed:
 
     {% for h in e.hidden %}{% if not (ed and loop.index0 in ed.usesHidden) %}{{ cb.hiddenPassive(h) }}{% endif %}{% endfor %}
 
-    {{ cb.notebook(e.notebook) }}
+    {{ cb.notebook(e.notebook, "notebook-title", e.notebookCanon) }}
 
     {% if ed %}
       <details class="cbook-original">

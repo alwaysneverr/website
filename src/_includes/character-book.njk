@@ -44,12 +44,16 @@
 {% endmacro %}
 
 {# Lines from the original hand-drawn notebook that the typed book doesn't have (_local/myproject/notebook.json).
-   Marked as the notebook's so they read as an older draft, not part of the book. #}
-{% macro notebook(lines, headingId="notebook-title") %}
+   Marked as the notebook's so they read as an older draft, not part of the book. canonNotes: where the canon changed
+   one of those lines, as the wiki's Trivia says. #}
+{% macro notebook(lines, headingId="notebook-title", canonNotes=[]) %}
   {%- if lines and lines.length -%}
   <section class="cbook-notebook" aria-labelledby="{{ headingId }}">
     <h2 class="cbook-notebook__title" id="{{ headingId }}">From the notebook</h2>
     <div class="cbook-card__info">{% for t in lines %}<p>{{ t | magika | safe }}</p>{% endfor %}</div>
+    {%- if canonNotes and canonNotes.length -%}
+    <div class="cbook-notebook__canon">{% for t in canonNotes %}<p>{{ t }}</p>{% endfor %}</div>
+    {%- endif -%}
   </section>
   {%- endif -%}
 {% endmacro %}
