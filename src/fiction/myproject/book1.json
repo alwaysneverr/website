@@ -85,7 +85,7 @@
       "name": "Aaron \"Aweapron\" Aranthia",
       "info": [
        "Former army",
-       "Ate the Weapon Fruit ranged version",
+       "Ate the Weapon Fruit: Ranged",
        "He grows a weapon out of his stump left feet",
        "He can turn both of his arms as a ranged weapon"
       ],
@@ -145,9 +145,9 @@
       "children": [],
       "edit": {
        "name": "Aaron \"Aweapron\" Aaranthia",
-       "power": "Weapon-Weapon Fruit User (Ranged version)",
+       "power": "Weapon Fruit: Ranged User",
        "bio": [
-        "Aaron \"Aweapron\" Aaranthia is a former EOD specialist that eats the Weapon-Weapon Power Fruit (Ranged version). The fruit allows him to have a weapon out of his stump left feet, and he can turn parts of his body into any kind of weapon, but he always chose to have explosives as his weapons due to his previous work as a soldier."
+        "Aaron \"Aweapron\" Aaranthia is a former EOD specialist that eats the Weapon Fruit: Ranged. The fruit allows him to have a weapon out of his stump left feet, and he can turn parts of his body into any kind of weapon, but he always chose to have explosives as his weapons due to his previous work as a soldier."
        ],
        "tags": [
         "Ranged",
@@ -269,9 +269,9 @@
       "children": [],
       "edit": {
        "name": "Baron \"Hoodie\" Bored",
-       "power": "Dodge-Dodge Fruit User",
+       "power": "Dodge Fruit User",
        "bio": [
-        "Baron \"Hoodie\" Bored is a hobo turned professional burglar that awakened his sense of slipperiness after eating the Dodge-Dodge Power Fruit, a feat of its own due to the slippery nature of the fruit itself. Due to the powers, he is impervious to ranged attack. The fruit allows him to sense danger and overclock his reflex, almost to a superhuman level, but he is still weak to a sure-hit attack."
+        "Baron \"Hoodie\" Bored is a hobo turned professional burglar that awakened his sense of slipperiness after eating the Dodge Power Fruit, a feat of its own due to the slippery nature of the fruit itself. Due to the powers, he is impervious to ranged attack. The fruit allows him to sense danger and overclock his reflex, almost to a superhuman level, but he is still weak to a sure-hit attack."
        ],
        "tags": [
         "Melee",
@@ -387,9 +387,9 @@
       "children": [],
       "edit": {
        "name": "\"Chrome Hat\"",
-       "power": "Teleport-Teleport Fruit User (Speculated)",
+       "power": "Teleport Fruit User (Speculated)",
        "bio": [
-        "\"Chrome Hat\" is an unknown man that are able to teleport stylishly by touching his eponymous hat, speculated to be granted by a power fruit, the Teleport-Teleport Fruit. He is also suspected to belong in a group of powered people with unknown intentions."
+        "\"Chrome Hat\" is an unknown man that are able to teleport stylishly by touching his eponymous hat, speculated to be granted by a power fruit, the Teleport Fruit. He is also suspected to belong in a group of powered people with unknown intentions."
        ],
        "tags": [
         "Melee",
@@ -448,7 +448,7 @@
       "name": "\"Doodle Creator\"",
       "info": [
        "Name unknown",
-       "Unknown fruit, theorized to be the Creator Fruit drawing version",
+       "Unknown fruit, theorized to be the Creator Fruit: Drawing",
        "Able to create anything out of his drawing, albeit lasting temporarily",
        "Was missing when we seek him out"
       ],
@@ -1110,7 +1110,7 @@
       "name": "\"Gears\"",
       "info": [
        "Name unknown, former mechanic",
-       "Ate the Weapons Fruit gears version",
+       "Ate the Weapon Fruit: Gears",
        "Able to turn any part of his body into gears like hammers, springs, cogs, wrenches and others"
       ],
       "quote": [],
@@ -1222,9 +1222,9 @@
       "children": [],
       "edit": {
        "name": "\"Gears\"",
-       "power": "Gears-Gears Fruit User (Speculated)",
+       "power": "Weapon Fruit: Gears User (Speculated)",
        "bio": [
-        "\"Gears\" is an unknown vigilante that speculated to have come across the Gears-Gears Fruit. Based on their familiarity with the gears and how to best use them, it is theorized that this person might be a mechanic or formerly employed as one."
+        "\"Gears\" is an unknown vigilante that speculated to have come across the Weapon Fruit: Gears. Based on their familiarity with the gears and how to best use them, it is theorized that this person might be a mechanic or formerly employed as one."
        ],
        "tags": [
         "Melee",
@@ -1549,7 +1549,7 @@
       "children": [],
       "edit": {
        "name": "I",
-       "power": "Paper-Paper Fruit User",
+       "power": "Paper Fruit User",
        "bio": [
         "\"I\" (or Mr. i) is a wrestler that accidentally granted the power to turn himself into paper version of himself, with unparalleled control."
        ],
@@ -3921,7 +3921,7 @@
       "id": "blake-jefferson",
       "name": "Blake Jefferson",
       "info": [
-       "Ate the Weapon Fruit blade version",
+       "Ate the Weapon Fruit: Blade",
        "Thought it was a cookie or biscuit",
        "The only swordsmen who doesn't own a sword, because he can turn parts of his body, or his entire body, into a blade."
       ],
